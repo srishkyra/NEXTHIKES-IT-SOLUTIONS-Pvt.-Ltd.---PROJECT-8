@@ -10,7 +10,7 @@ SC-08,"Task 5: recommender returns ranked, explained results through the Flask A
 SC-09,Task 6: pipeline ingests a new monthly file incrementally and updates dashboard KPIs and drift checks.,Met,NB03 S6,2026-12-30T06:03:05+00:00
 SC-10,Task 7: remote and freelance proxy analysis with short-horizon forecasts and stated limitations.,Met,NB02 S7: 7 indicators with trend tests; 6 forecast 14 days ahead with Exponential smoothing; limitations L-04 and L-15,2026-12-23T09:28:33+00:00
 SC-11,"Task 8: conservative, base and optimistic scenarios with uncertainty.",Met,"NB02 S8: conservative, base and optimistic scenarios with ranges for total, 10 categories and 5 technology themes over 8 weeks",2026-12-23T09:28:38+00:00
-SC-12,pytest suite and ruff pass in GitHub Actions CI.,Met,".github/workflows/ci.yml; CI run 1, commit 9354283, passed",2026-12-30T06:21:15+00:00
+SC-12,pytest suite and ruff pass in GitHub Actions CI.,Met,GitHub Actions CI: ruff and pytest passed,2026-12-30T07:27:58+00:00
 SC-13,"Docker Compose stack starts; /health, /categories and /recommend respond correctly.",Met,docker-compose.yml; scripts/smoke_test.py,2026-12-30T06:10:14+00:00
 SC-14,Live Streamlit app passes the post-deployment smoke tests.,Pending,,2026-12-23T07:00:54+00:00
 SC-15,"Every headline number in the notebooks, README, dashboard and API matches results.json.",Pending,,2026-12-23T07:00:54+00:00
