@@ -4,7 +4,7 @@ Author: Srishti Sharma
 
 Analysis of Upwork job postings, with demand forecasts, a job recommender and a market dashboard.
 
-**Live app:** not deployed yet
+**Live app:** https://nexthikes-job-market-analysis.streamlit.app
 
 ## Data
 
@@ -20,8 +20,8 @@ Analysis of Upwork job postings, with demand forecasts, a job recommender and a 
 | Task 2 | Emerging job categories from posting frequency | Met | NB02 S4: 10 categories and 79 title clusters ranked by share growth with trend tests; emerging: 0 categories, 1 clusters |
 | Task 3 | Predict high-demand job roles | Met | NB02 S5: 7 methods, rolling-origin MAE, RMSE and MAPE; selected Random forest, 14.4% margin over best baseline (Seasonal naive) at 7 days |
 | Task 4 | Compare average hourly rates across countries | Met | NB02 S6: interactive choropleth and intervals for 79 countries with at least 50 hourly postings |
-| Task 5 | Personalised job recommendation engine | In progress | NB03 S1: design recorded |
-| Task 6 | Track market dynamics over months | In progress | NB03 S6; dashboard in S7 |
+| Task 5 | Personalised job recommendation engine | Met | NB03 S1-S5; api/app.py, streamlit_app.py, docs/API.md |
+| Task 6 | Track market dynamics over months | Met | NB03 S6; dashboard tab in streamlit_app.py |
 | Task 7 | Remote work trends | Met | NB02 S7: 7 indicators with trend tests; 6 forecast 14 days ahead with Exponential smoothing; limitations L-04 and L-15 |
 | Task 8 | Predict future job market trends | Met | NB02 S8: conservative, base and optimistic scenarios with ranges for total, 10 categories and 5 technology themes over 8 weeks |
 

@@ -8,6 +8,7 @@ Results are recorded only if every check passes.
 """
 
 import json
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -67,15 +68,18 @@ def app_checks(index):
     checks["app starts without errors"] = not app.exception
     checks["dashboard shows four KPIs"] = len(app.metric) == 4
 
-    app.text_input[0].input("python data analysis")
-    app.button[0].click().run()
+    def submit(skills):
+        app.text_input(key="skills").input(skills)
+        next(button for button in app.button if button.label == "Recommend jobs").click().run()
+
+    submit("python data analysis")
     expected = recommender.recommend(
         index, recommender.build_preferences(index, {"skills": "python data analysis"}))
-    checks["app matches the module"] = (
-        not app.exception and list(app.dataframe[0].value["title"]) == list(expected["title"]))
+    cards = [block.value for block in app.markdown if re.match(r"#### \d+\. ", block.value)]
+    titles = [re.sub(r"\\(.)", r"\1", card.split(". ", 1)[1]) for card in cards]
+    checks["app matches the module"] = not app.exception and titles == list(expected["title"])
 
-    app.text_input[0].input("")
-    app.button[0].click().run()
+    submit("")
     checks["app shows a validation message"] = not app.exception and len(app.error) == 1
     return checks
 
