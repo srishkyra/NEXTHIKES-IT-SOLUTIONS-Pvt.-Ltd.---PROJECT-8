@@ -4,7 +4,7 @@ Author: Srishti Sharma
 
 Analysis of Upwork job postings, with demand forecasts, a job recommender and a market dashboard.
 
-**Live app:** not deployed yet
+**Live app:** https://nexthikes-job-market-analysis.streamlit.app
 
 ## Data
 

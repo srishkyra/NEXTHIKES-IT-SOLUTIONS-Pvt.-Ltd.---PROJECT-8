@@ -5816,11 +5816,11 @@
   },
   "task5": {
     "_updated_at": {
-      "representation": "2026-12-30T07:39:16+00:00",
-      "profile": "2026-12-30T07:39:19+00:00",
-      "algorithm": "2026-12-30T07:39:25+00:00",
-      "evaluation": "2026-12-30T07:39:30+00:00",
-      "integration": "2026-12-30T07:14:25+00:00",
+      "representation": "2026-12-30T07:43:03+00:00",
+      "profile": "2026-12-30T07:43:07+00:00",
+      "algorithm": "2026-12-30T07:43:13+00:00",
+      "evaluation": "2026-12-30T07:43:17+00:00",
+      "integration": "2026-12-30T07:44:57+00:00",
       "docker": "2026-12-30T06:10:14+00:00"
     },
     "representation": {
@@ -6092,7 +6092,7 @@
           "mean relevance in results": 0.5434513108015832
         }
       ],
-      "query_seconds_max": 0.125
+      "query_seconds_max": 0.122
     },
     "evaluation": {
       "queries": 20,
@@ -6304,12 +6304,12 @@
   },
   "task6": {
     "_updated_at": {
-      "ingestion": "2026-12-30T07:39:44+00:00",
-      "duplicate_tests": "2026-12-30T07:39:44+00:00",
-      "reconciliation": "2026-12-30T07:39:44+00:00",
-      "kpi_monthly": "2026-12-30T07:39:44+00:00",
-      "drift": "2026-12-30T07:39:44+00:00",
-      "drift_flagged": "2026-12-30T07:39:44+00:00"
+      "ingestion": "2026-12-30T07:43:32+00:00",
+      "duplicate_tests": "2026-12-30T07:43:32+00:00",
+      "reconciliation": "2026-12-30T07:43:32+00:00",
+      "kpi_monthly": "2026-12-30T07:43:32+00:00",
+      "drift": "2026-12-30T07:43:32+00:00",
+      "drift_flagged": "2026-12-30T07:43:32+00:00"
     },
     "ingestion": [
       {
@@ -7731,12 +7731,12 @@
     },
     "nb03": {
       "_updated_at": {
-        "notebook": "2026-12-30T07:39:07+00:00",
-        "author": "2026-12-30T07:39:07+00:00",
-        "environment": "2026-12-30T07:39:07+00:00",
-        "seed": "2026-12-30T07:39:07+00:00",
-        "input_content_hash": "2026-12-30T07:39:07+00:00",
-        "parameters": "2026-12-30T07:39:07+00:00"
+        "notebook": "2026-12-30T07:42:54+00:00",
+        "author": "2026-12-30T07:42:54+00:00",
+        "environment": "2026-12-30T07:42:54+00:00",
+        "seed": "2026-12-30T07:42:54+00:00",
+        "input_content_hash": "2026-12-30T07:42:54+00:00",
+        "parameters": "2026-12-30T07:42:54+00:00"
       },
       "notebook": "NextHikes Solutions - Notebook 3",
       "author": "Srishti Sharma",

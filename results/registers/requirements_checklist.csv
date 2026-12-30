@@ -3,16 +3,16 @@ REQ-01,"Task 1: correlation between job title keywords and offered pay, with sta
 REQ-02,Task 2: list of emerging job categories with growth analysis over time.,Met,"NB02 S4: 10 categories and 79 title clusters ranked by share growth with trend tests; emerging: 0 categories, 1 clusters",2026-12-23T09:26:18+00:00
 REQ-03,Task 3: predictive model with accuracy metrics and a visual of demand trends over time.,Met,"NB02 S5: 7 methods, rolling-origin MAE, RMSE and MAPE; selected Random forest, 14.4% margin over best baseline (Seasonal naive) at 7 days",2026-12-23T09:28:11+00:00
 REQ-04,Task 4: interactive map or chart of hourly rates by country.,Met,NB02 S6: interactive choropleth and intervals for 79 countries with at least 50 hourly postings,2026-12-23T09:28:19+00:00
-REQ-05,Task 5: working prototype of the recommendation engine.,Met,"NB03 S4: src/recommender.py returns ranked, explained recommendations",2026-12-30T07:39:25+00:00
-REQ-06,Task 5: API documentation.,Met,docs/API.md,2026-12-30T07:14:25+00:00
-REQ-07,Task 5: user interface for interaction.,Met,streamlit_app.py,2026-12-30T07:14:25+00:00
-REQ-08,Task 6: dashboard that updates monthly with new trends.,In progress,NB03 S6; dashboard in S7,2026-12-30T07:39:44+00:00
+REQ-05,Task 5: working prototype of the recommendation engine.,Met,"NB03 S4: src/recommender.py returns ranked, explained recommendations",2026-12-30T07:43:13+00:00
+REQ-06,Task 5: API documentation.,Met,docs/API.md,2026-12-30T07:44:57+00:00
+REQ-07,Task 5: user interface for interaction.,Met,streamlit_app.py,2026-12-30T07:44:57+00:00
+REQ-08,Task 6: dashboard that updates monthly with new trends.,Met,NB03 S6 pipeline; dashboard tab in streamlit_app.py,2026-12-30T07:44:57+00:00
 REQ-09,Task 7: remote work trend analysis with data-backed forecasts.,Met,NB02 S7: 7 indicators with trend tests; 6 forecast 14 days ahead with Exponential smoothing; limitations L-04 and L-15,2026-12-23T09:28:33+00:00
 REQ-10,Task 8: predictive analytics with potential future scenarios.,Met,"NB02 S8: conservative, base and optimistic scenarios with ranges for total, 10 categories and 5 technology themes over 8 weeks",2026-12-23T09:28:38+00:00
-REQ-11,"Python, Pandas and SQL used for analytics (SQL through SQLite).",Met,Pandas throughout; SQL through SQLite in src/pipeline.py,2026-12-30T07:14:25+00:00
+REQ-11,"Python, Pandas and SQL used for analytics (SQL through SQLite).",Met,Pandas throughout; SQL through SQLite in src/pipeline.py,2026-12-30T07:44:57+00:00
 REQ-12,Scikit-Learn and TensorFlow used for machine learning models.,Met,Scikit-Learn: NB02 S2 and S5; TensorFlow: NB02 S5,2026-12-23T09:28:11+00:00
 REQ-13,"Matplotlib, Seaborn and Plotly used for visualisation, including interactive graphs.",Met,"NB02 S3–S6: Matplotlib, Seaborn and Plotly charts, including interactive graphs",2026-12-23T09:28:19+00:00
-REQ-14,Flask used for API development.,Met,api/app.py,2026-12-30T07:14:25+00:00
+REQ-14,Flask used for API development.,Met,api/app.py,2026-12-30T07:44:57+00:00
 REQ-15,A Dockerfile for each service.,Met,"docker/Dockerfile.api, docker/Dockerfile.dashboard",2026-12-30T06:10:14+00:00
 REQ-16,Docker Compose scripts to manage the multi-container set-up.,Met,docker-compose.yml,2026-12-30T06:10:14+00:00
 REQ-17,"Instructions to build, run and deploy the containers.",Met,docs/DEPLOYMENT.md,2026-12-30T06:10:14+00:00
