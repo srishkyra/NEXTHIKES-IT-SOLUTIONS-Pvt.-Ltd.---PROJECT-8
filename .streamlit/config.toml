@@ -6,6 +6,18 @@ secondaryBackgroundColor = "#FFFCF5"
 textColor = "#0B2340"
 borderColor = "#B9975B"
 baseRadius = "0.6rem"
+greenColor = "#1B3B2E"
+greenBackgroundColor = "#E3E8DF"
+greenTextColor = "#1B3B2E"
+blueColor = "#0B2340"
+blueBackgroundColor = "#E2E5EA"
+blueTextColor = "#0B2340"
+orangeColor = "#6B1320"
+orangeBackgroundColor = "#F2E1DF"
+orangeTextColor = "#6B1320"
+grayColor = "#5C4A24"
+grayBackgroundColor = "#EFE4CF"
+grayTextColor = "#5C4A24"
 
 [browser]
 gatherUsageStats = false
