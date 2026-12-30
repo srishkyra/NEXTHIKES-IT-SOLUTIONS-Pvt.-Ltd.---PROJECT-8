@@ -13,4 +13,4 @@ SC-11,"Task 8: conservative, base and optimistic scenarios with uncertainty.",Me
 SC-12,pytest suite and ruff pass in GitHub Actions CI.,Met,GitHub Actions CI: ruff and pytest passed,2026-12-30T07:27:58+00:00
 SC-13,"Docker Compose stack starts; /health, /categories and /recommend respond correctly.",Met,docker-compose.yml; scripts/smoke_test.py,2026-12-30T06:10:14+00:00
 SC-14,Live Streamlit app passes the post-deployment smoke tests.,Met,"Live app checked on 30 Dec 2026: overview, example search, dashboard and invalid-input message",2026-12-30T07:47:35+00:00
-SC-15,"Every headline number in the notebooks, README, dashboard and API matches results.json.",Met,scripts/verify_project.py consistency checks,2026-12-30T07:45:03+00:00
+SC-15,"Every headline number in the notebooks, README, dashboard and API matches results.json.",Met,scripts/verify_project.py consistency checks,2026-12-30T08:15:54+00:00
