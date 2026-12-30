@@ -1,0 +1,101 @@
+row,category,title,category_keyword,correct
+1,"Video, Audio & Animation",YouTube Video Editor,youtube,True
+2,"Video, Audio & Animation",Spanish MEXICO Male Voice,voice,True
+3,"Video, Audio & Animation",Classic Rock (60s - 90s) YouTube Script Writer,youtube,False
+4,"Video, Audio & Animation",NYC Premiere Event Photographer,premiere,False
+5,"Video, Audio & Animation",Freelancer Needed: Python Audio Transcription CLI with NLP Transformers,audio,False
+6,"Video, Audio & Animation",Looking for voice over artist for YouTube channel,voice over,True
+7,"Video, Audio & Animation",Object removal in short video,video,True
+8,"Video, Audio & Animation",Seeking 50+ UGC Creator and share it on social media,ugc,True
+9,"Video, Audio & Animation",Voice Recording Project for Native Users (UK) and UK Accent Speakers,voice,True
+10,"Video, Audio & Animation",Restaurant Videographer,videographer,True
+11,Writing & Translation,The Guardian Editor,editor,True
+12,Writing & Translation,Translate english to spanish,translate,True
+13,Writing & Translation,Skilled Sports Betting Analysts & Expert Writers,writers,True
+14,Writing & Translation,"Is my brother a zombie, children's picture book",book,True
+15,Writing & Translation,Article publication on thestar.com website,article,False
+16,Writing & Translation,English to Hmong proofreading,proofreading,True
+17,Writing & Translation,Need Arabic writers that can understand and write Arabic,writers,True
+18,Writing & Translation,English to German Translations,translations,True
+19,Writing & Translation,SEO-Friendly Web Development Articles - Long-Term Opportunity,articles,True
+20,Writing & Translation,Copywriter and Email Marketer For Holistic/Functional Medicine Clinic,copywriter,True
+21,"Data, AI & Analytics",Executive Sous Chef for Large Scale Data Center,data,False
+22,"Data, AI & Analytics",LLM and engineered prompt consultant,llm,True
+23,"Data, AI & Analytics",create a 4 real time Odoo Dashboards with filters,dashboards,True
+24,"Data, AI & Analytics",Data Cleansing: Missing Info,data,True
+25,"Data, AI & Analytics",Scrap Discord Servers data,scrap,True
+26,"Data, AI & Analytics",Brainstorming on Chat gpt,gpt,True
+27,"Data, AI & Analytics",GPT based AI chatbot,gpt,True
+28,"Data, AI & Analytics",Create an App that will utilize AI to gather info form a selected database to answer users questions,ai,True
+29,"Data, AI & Analytics",Artificial intelligence expert,artificial intelligence,True
+30,"Data, AI & Analytics",ETL Developer with scraping and GCP experience,scraping,True
+31,Design & Creative,Revit Construction Drawings,revit,True
+32,Design & Creative,Find All Addresses In Google Maps Drawing,drawing,False
+33,Design & Creative,Seeking Graphic Designer for The Lance Wallnau Show Social Media Banners,graphic,True
+34,Design & Creative,30kW EV Charger PCB Design,design,False
+35,Design & Creative,Create me a company logo,logo,True
+36,Design & Creative,Need Photographer to Shoot,photographer,True
+37,Design & Creative,Visual UI UX designer,ui,True
+38,Design & Creative,Recreate png logo into svg,logo,True
+39,Design & Creative,Junior Photographer Athens,photographer,True
+40,Design & Creative,3D Generalist and composer needed to create 2 full CG shots,3d,True
+41,Web Development,Looking for wordpress expert on docker,wordpress,True
+42,Web Development,Mobile and Backend Developer wanted,backend,True
+43,Web Development,Active Campaign and Go High Level Expert Needed,go high level,True
+44,Web Development,Web Development Work - Health Site,web,True
+45,Web Development,Wordpress Site,wordpress,True
+46,Web Development,Needed an Expert Shopify Developer,shopify,True
+47,Web Development,Wordpress Website Integration with Hotel API,wordpress,True
+48,Web Development,Migrate woocommerce product template w/ acf fields and child products in categories,woocommerce,True
+49,Web Development,Build static product and services website using WordPress,website,True
+50,Web Development,Need opt in form created for wordpress landing page,wordpress,True
+51,Software & Mobile Development,Simulation Tool Developer for Manufacturing Optimization,developer,True
+52,Software & Mobile Development,Frappe / ERPNext Developer,developer,True
+53,Software & Mobile Development,Experienced Devops Engineer,devops,True
+54,Software & Mobile Development,Lead Generation and Cold Email Automation,automation,False
+55,Software & Mobile Development,Golang client for Matrix using SDK,golang,True
+56,Software & Mobile Development,Development of FGD steel duct dismantling procedure,development,False
+57,Software & Mobile Development,Need a PERL programmer to help us with our old database,programmer,True
+58,Software & Mobile Development,KESHAH App Development,app,True
+59,Software & Mobile Development,Need freelancer for host android app,android,True
+60,Software & Mobile Development,"CSVs from gmail, to JSON api.",api,True
+61,Admin & Customer Support,Quick 10 minute task -Acorns,task,False
+62,Admin & Customer Support,Online store manager,manager,True
+63,Admin & Customer Support,Looking for an amazon va UK WHOLESALE market - for client,va,True
+64,Admin & Customer Support,Operations Manager,operations,True
+65,Admin & Customer Support,Animals Clinics Research In USA,research,True
+66,Admin & Customer Support,Project Management,project management,True
+67,Admin & Customer Support,VA - Real Estate Investor - Underwriter / Negotiator / Wholesaling,va,True
+68,Admin & Customer Support,Nationwide Recruiters Needed for Exciting Opportunity - Work Your Own Hours,recruiters,True
+69,Admin & Customer Support,Looking for assistant (who speaks Arabic),assistant,True
+70,Admin & Customer Support,Marketing Administrative Assistant,administrative,True
+71,Sales & Lead Generation,Social Media Influencer Outreach | Email List Building,outreach,True
+72,Sales & Lead Generation,Business Development Expert,business development,True
+73,Sales & Lead Generation,Cold Calling for Marketing Campaign,cold calling,True
+74,Sales & Lead Generation,Sourcing Agent for a Product,agent,False
+75,Sales & Lead Generation,Hiring Sales Call person (Europe),sales,True
+76,Sales & Lead Generation,Amazon Market Estimation for 10 European Markets / Total Sales / Phones & Accessories,sales,False
+77,Sales & Lead Generation,Intercom chat flow setter,setter,False
+78,Sales & Lead Generation,Real Estate Appointment Setter,appointment setter,True
+79,Sales & Lead Generation,Open Air Dumpster Leads,leads,True
+80,Sales & Lead Generation,International sales representatives,sales,True
+81,Digital Marketing,Need Ebay accounts for my team,ebay,False
+82,Digital Marketing,SMS Marketing Expert (Klaviyo) for List Segmenting,marketing,True
+83,Digital Marketing,Professional Social Media Hacker,social media,True
+84,Digital Marketing,Digital Marketing Strategists,marketing,True
+85,Digital Marketing,Digital marketing expert needed for driving traffic to online store,marketing,True
+86,Digital Marketing,Implement dynamic params to Google ad manager,ad,True
+87,Digital Marketing,Facebook E-commerce Advertisement Editor,facebook,True
+88,Digital Marketing,LinkedIn advertising to sell conference tickets,linkedin,True
+89,Digital Marketing,Design Creative Display Ads,ads,False
+90,Digital Marketing,Update Email Address from Employee Name & Company name from Linkedin/Apollo,email,False
+91,"Finance, Accounting & Legal",CPA for SCorp and Partnership Tax Return Reviews,cpa,True
+92,"Finance, Accounting & Legal",Zoho Accountant,accountant,True
+93,"Finance, Accounting & Legal",Experienced Tax Consultant Needed for U.S. LLC Owned by Non-Resident,tax,True
+94,"Finance, Accounting & Legal",Accountant,accountant,True
+95,"Finance, Accounting & Legal",Looking for a lawyer to help draft an investor agreement,lawyer,True
+96,"Finance, Accounting & Legal",Technical Analysis & Algo Trading of US Stocks,trading,True
+97,"Finance, Accounting & Legal",Tax Filing for Polish Virtual Asset Service Provider Entity,tax,True
+98,"Finance, Accounting & Legal",Private equity valuation advisor needed,valuation,True
+99,"Finance, Accounting & Legal",Lawyer to Review Consultation Contract,lawyer,True
+100,"Finance, Accounting & Legal",Forex Trader PA,forex,True

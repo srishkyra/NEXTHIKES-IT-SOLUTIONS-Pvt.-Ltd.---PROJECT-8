@@ -1,0 +1,28 @@
+FROM python:3.14-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    NLTK_DATA=/usr/local/share/nltk_data \
+    MPLCONFIGDIR=/tmp/matplotlib
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+# NLTK data comes from the project folder, so the build needs no download
+COPY docker/nltk_data/ /usr/local/share/nltk_data/
+RUN chmod -R a+rX /usr/local/share/nltk_data
+RUN python -c "from nltk.corpus import stopwords, wordnet; stopwords.words('english'); wordnet.ensure_loaded()"
+
+COPY src/ src/
+COPY .streamlit/ .streamlit/
+COPY streamlit_app.py .
+
+RUN useradd --create-home appuser
+USER appuser
+
+EXPOSE 8501
+CMD ["streamlit", "run", "streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]

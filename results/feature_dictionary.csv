@@ -1,0 +1,50 @@
+column,group,dtype,missing_pct,description
+job_id,Identifiers and source fields,string,0.0,Upwork job ID from the link (unique key)
+link,Identifiers and source fields,string,0.0,Posting URL
+title,Identifiers and source fields,string,0.0,"Clean title (HTML decoded, original wording)"
+published_date,Identifiers and source fields,"datetime64[us, UTC]",0.0,Posting timestamp (UTC)
+is_hourly,Identifiers and source fields,bool,0.0,True = hourly job
+country,Identifiers and source fields,string,2.07,Client's country (missing if not given)
+hourly_low,Identifiers and source fields,float64,58.17,Raw lower hourly bound (USD)
+hourly_high,Identifiers and source fields,float64,59.66,Raw upper hourly bound (USD)
+budget,Identifiers and source fields,float64,57.55,Raw fixed budget (USD)
+hourly_low_capped,Pay,float64,58.17,hourly_low capped at P99
+hourly_high_capped,Pay,float64,59.66,hourly_high capped at P99
+budget_capped,Pay,float64,57.55,budget capped at P99
+job_type,Pay,category,0.0,Hourly / Fixed-price
+rate_status,Pay,category,0.0,Which hourly bounds exist
+hourly_mid,Pay,float64,59.66,Midpoint of raw bounds (both bounds only)
+hourly_mid_capped,Pay,float64,59.66,Midpoint of capped bounds
+hourly_range,Pay,float64,59.66,high − low (USD)
+hourly_range_ratio,Pay,float64,59.66,high ÷ low
+hourly_mid_log10,Pay,float64,59.66,log10 of raw midpoint
+budget_log10,Pay,float64,57.55,log10 of raw budget
+budget_band,Pay,category,57.55,Budget size band
+has_pay,Pay,bool,0.0,Usable pay present
+date,Time,"datetime64[us, UTC]",0.0,UTC calendar day
+month_label,Time,string,0.0,YYYY-MM label (partial months)
+week_start,Time,"datetime64[us, UTC]",0.0,Monday of calendar week
+weekday,Time,category,0.0,Day name (ordered)
+weekday_num,Time,int8,0.0,0 = Monday
+hour_utc,Time,int8,0.0,Hour (UTC)
+is_weekend,Time,bool,0.0,Saturday or Sunday
+in_trend_window,Time,bool,0.0,16 Feb – 23 Mar 2024
+period,Time,category,0.0,Collection period
+trend_week,Time,Int8,6.25,7-day block from 16 Feb (1–6)
+is_full_trend_week,Time,bool,0.0,Complete 7-day block
+is_anomaly_day,Time,bool,0.0,"13 Feb, 15 Feb or 24 Mar"
+title_norm,Title and category,string,0.0,Normalised title for analysis
+title_word_count,Title and category,int16,0.0,Words in title_norm
+title_char_count,Title and category,int16,0.0,Characters in title
+title_has_non_ascii,Title and category,bool,0.0,Title has non-ASCII characters
+title_norm_empty,Title and category,bool[pyarrow],0.0,Nothing left after normalisation
+category,Title and category,category,0.0,Rule-based job category
+category_keyword,Title and category,string,0.0,Keyword that assigned the category
+category_tier,Title and category,str,0.0,main / fallback / none
+pay_analysis_hourly,Analysis flags,bool,0.0,Use in hourly pay analysis
+pay_analysis_fixed,Analysis flags,bool,0.0,Use in budget analysis
+pay_above_cap,Analysis flags,bool,0.0,Any raw pay above its cap
+country_known,Analysis flags,bool,0.0,Country present
+category_known,Analysis flags,bool,0.0,Category is not Other
+trend_analysis,Analysis flags,bool,0.0,Use in daily trend analysis
+weekly_trend_analysis,Analysis flags,bool,0.0,Use in weekly trend analysis

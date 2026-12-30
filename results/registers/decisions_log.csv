@@ -1,0 +1,57 @@
+id,description,status,evidence,last_updated
+D-01,Exactly three notebooks; the QA framework adds no extra notebooks.,Adopted,"Project plan §1, §5",2026-12-23T07:00:54+00:00
+D-02,"Reusable logic lives once in src/ and is imported by the notebooks, API, Streamlit app and tests.",Adopted,Project plan §5,2026-12-23T07:00:54+00:00
+D-03,"Live app on Streamlit Community Cloud, importing src/ directly (mentor instruction).",Adopted,Project plan §5,2026-12-23T07:00:54+00:00
+D-04,Flask API and full system run through Docker Compose and are tested locally.,Adopted,Project plan §5,2026-12-23T07:00:54+00:00
+D-05,Raw CSV is gitignored; processed Parquet and a small test fixture are committed.,Adopted,Project plan §5,2026-12-23T07:00:54+00:00
+D-06,SQLite database is built from the Parquet and created at app start-up if missing; not committed.,Adopted,Project plan §5,2026-12-23T07:00:54+00:00
+D-07,"Reliable trend window is 16 Feb to 23 Mar 2024 (inclusive); earlier postings, 15 Feb and 24 Mar are excluded from trend analysis.",Adopted,Project plan §3; src/config.py,2026-12-23T07:00:54+00:00
+D-08,Hourly pay and fixed budgets are never combined or directly compared.,Adopted,Project plan §4,2026-12-23T07:00:54+00:00
+D-09,Missing hourly rates are not imputed; those jobs stay in demand analysis only.,Adopted,Project plan §4,2026-12-23T07:00:54+00:00
+D-10,Raw and winsorised pay columns are both kept; extremes are investigated before being treated as errors.,Adopted,Project plan §4,2026-12-23T07:00:54+00:00
+D-11,Forecast horizon is 1–2 weeks; anything longer is presented as a scenario.,Adopted,Project plan §4,2026-12-23T07:00:54+00:00
+D-13,Single results/results.json; each notebook writes only its own keys through src/results.py.,Adopted,Project plan §9.5; src/results.py,2026-12-23T07:00:54+00:00
+D-14,Christmas tartan palette defined once in src/palette.py: six colours from the reference image plus three pink and three blue shades; 'Other' is Champagne with a thin Deep Navy outline so it stays visible on Soft Ivory.,Adopted,Project plan §9.14; src/palette.py,2026-12-23T07:00:54+00:00
+D-15,Global random seed 42 for all stochastic steps.,Adopted,src/config.py,2026-12-23T07:00:54+00:00
+D-16,All markdown and documentation in British English.,Adopted,Project plan §1,2026-12-23T07:00:54+00:00
+D-17,"Drop the single row with no title, link, pay or country.",Adopted,"NB01 S3.1, S3.12",2026-12-23T07:01:00+00:00
+D-18,"De-duplicate by Upwork job ID (from the link), keeping the last copy in file order: 517 rows removed.",Adopted,NB01 S3.3; src/cleaning.py clean_raw(),2026-12-23T07:01:00+00:00
+D-19,Decode HTML entities once and normalise whitespace in title and country; case and wording are preserved (lower-casing happens only in the S5 normalised title).,Adopted,NB01 S3.9–S3.10; src/cleaning.py clean_text(),2026-12-23T07:01:00+00:00
+D-20,"Impossible pay values (non-positive, low above high, pay on the wrong job type) are set to missing; valid extremes are kept for Section 4.",Adopted,NB01 S3.7–S3.8; none found in the current data,2026-12-23T07:01:00+00:00
+D-21,Postings before the collection start are kept in the clean data and excluded from trend analysis through the S5 trend-window flag.,Adopted,NB01 S3.5,2026-12-23T07:01:00+00:00
+D-22,Duplicate detection across monthly files (NB03 S6) uses job_id rather than the full link.,Adopted,NB01 S3.3,2026-12-23T07:01:00+00:00
+D-23,"Pay outliers are winsorised at the 99th percentile, upper tail only (caps: hourly_low 75, hourly_high 200, budget 9,999); the lower tail is kept as posted.",Adopted,NB01 S4.2–S4.5; src/config.py WINSOR_UPPER_QUANTILE,2026-12-23T07:01:02+00:00
+D-24,Raw pay columns are kept beside *_capped columns. Means and models use capped values; medians and checks on extremes use raw values.,Adopted,NB01 S4.5; src/cleaning.py apply_caps(),2026-12-23T07:01:02+00:00
+D-25,"Caps are computed once on the clean historical data, stored in results.json (dataset.outliers.caps) and reused unchanged for new monthly data.",Adopted,NB01 S4.8,2026-12-23T07:01:02+00:00
+D-26,"Weekly analysis uses trend_week: 7-day blocks counted from Fri 16 Feb, giving 5 full weeks (16 Feb – 21 Mar) plus a flagged 2-day remainder. Calendar week_start is kept for reference only.",Adopted,NB01 S5.2,2026-12-23T07:01:19+00:00
+D-27,The hourly midpoint (raw and capped) is computed only when both bounds exist; single-bound jobs are flagged by rate_status and excluded from pay analysis.,Adopted,NB01 S5.1,2026-12-23T07:01:19+00:00
+D-28,"Fixed-price budgets are grouped into six bands: ≤25, 26–100, 101–500, 501–1,000, 1,001–5,000, >5,000.",Adopted,NB01 S5.1; src/features.py BUDGET_BANDS,2026-12-23T07:01:19+00:00
+D-29,"Rule-based categories: 10 named categories plus Other, two keyword tiers (main, then fallback), first match wins; AI and data terms ranked above design, web and software so AI work stays visible.",Adopted,NB01 S5.4; src/categories.py,2026-12-23T07:01:19+00:00
+D-30,"Analysis flags define the rows each analysis uses (pay_analysis_hourly, pay_analysis_fixed, trend_analysis, weekly_trend_analysis, country_known, category_known).",Adopted,NB01 S5.5; src/features.py add_analysis_flags(),2026-12-23T07:01:19+00:00
+D-31,The processed dataset is verified by a version-independent content hash (results.content_hash); the Parquet file hash is recorded for traceability only.,Adopted,NB01 S5.7; src/results.py,2026-12-23T07:01:19+00:00
+D-32,Statistical test helpers live in src/stat_tests.py (added to the src/ structure) and are shared by NB01 and NB02.,Adopted,NB01 S7.1; src/stat_tests.py,2026-12-23T07:01:28+00:00
+D-33,"Inference rule: non-parametric tests for pay; every test reports an effect size with conventional thresholds; p-values are Holm-adjusted within each section; conclusions rest on effect size, not significance alone.",Adopted,NB01 S7.10; src/stat_tests.py,2026-12-23T07:01:28+00:00
+D-34,Country comparisons in EDA use the 15 countries with the most postings; formal minimum sample sizes for country pay comparisons are set in NB02 S6.,Adopted,NB01 S7.1,2026-12-23T07:01:28+00:00
+D-35,"Exploratory regression: ln(capped hourly midpoint) on country (top 10 + other), category and weekday, OLS with HC3 robust errors; references United States, Web Development, Monday; coefficients reported as % differences.",Adopted,NB01 S8.7,2026-12-23T07:01:36+00:00
+D-36,"VIF is not computed: the predictors are one-hot categorical factors (no continuous predictors), and the midpoint is derived from low and high, which are not used as predictors.",Adopted,NB01 S8.7,2026-12-23T07:01:36+00:00
+D-37,"Gap days (17 Feb, 18 Feb, 20 Feb) stay in the trend window; forecasting in NB02 S5 treats them as known data-quality points (checked for influence) rather than as true demand changes.",Adopted,NB01 S9.4; results.json eda.temporal.gap_days_in_trend_window,2026-12-23T07:01:37+00:00
+D-38,Task 3 forecasts are judged mainly at 7 days ahead; 14 days is a secondary check because the series is short.,Adopted,NB02 S1.10; src/config.py,2026-12-23T09:22:58+00:00
+D-39,"Title preprocessing (stopwords, lemmatisation, protected terms) lives in src/nlp.py for NB02 and NB03.",Adopted,"NB02 S2.2; needs the NLTK wordnet and stopwords data, also in deployment",2026-12-23T09:24:12+00:00
+D-40,"Rule-based categories stay unchanged, so the NB01 content hash holds. Title clusters are a separate, additional label saved in data/processed/title_clusters.parquet.",Adopted,"NB02 S2.6–S2.8: k = 80, chosen as the smallest k within 95% of the best silhouette",2026-12-23T09:24:12+00:00
+D-41,Confidence intervals for rank-biserial r (Hanley-McNeil) and median differences (bootstrap) are added to src/stat_tests.py.,Adopted,NB02 S3.3,2026-12-23T09:26:08+00:00
+D-42,Task 1 keywords are unigrams and bigrams in at least 200 postings per pay type; premium or discount needs a Holm-significant test and |r| of at least 0.10.,Adopted,NB02 S3.2 and S3.5,2026-12-23T09:26:08+00:00
+D-43,"A category or title cluster is 'emerging' when its daily market share has a positive, Holm-significant linear trend (HAC errors), its share rose by at least 10% between weeks 1–2 and weeks 4–5, and the slope stays positive without the gap days.",Adopted,NB02 S4.3,2026-12-23T09:26:18+00:00
+D-44,Forecasts are evaluated by rolling origin (at least 21 training days). The model with the lowest mean category MAE ratio to seasonal naive at 7 days is used for categories; the total uses the model with the lowest total MAE.,Adopted,NB02 S5.5–S5.6,2026-12-23T09:28:11+00:00
+D-45,"Country pay comparisons need at least 50 hourly postings, the smallest tested minimum at which 90% of countries have a median interval within 20% of the median.",Adopted,NB02 S6.2,2026-12-23T09:28:19+00:00
+D-46,"Remote and freelance trends use title-wording indicators (explicit remote, virtual assistant, freelance, duration and location-bound phrases) and the hourly contract share.",Adopted,NB02 S7.1,2026-12-23T09:28:33+00:00
+D-47,Scenarios run 8 weeks: weeks 1-2 use the forecasts; later weeks apply damped (0.8) total changes and recent 21-day share trends.,Adopted,NB02 S8.4–S8.5,2026-12-23T09:28:38+00:00
+D-48,Keep the last copy of a duplicated job ID. A-08 is accepted for use only if at most 1% of postings could be affected.,Adopted,NB02 S9.8,2026-12-23T09:28:40+00:00
+D-49,"The recommender is content-based: title similarity plus pay fit and recency, with filters for job type, category, country and minimum pay. Starting weights are compared in NB03 S5.",Adopted,NB03 S1.9-S1.12; src/config.py,2026-12-30T06:01:57+00:00
+D-50,"A minimum pay requires a job type, so hourly and fixed pay are never mixed. Hourly jobs qualify on their highest stated rate; jobs without pay are excluded only when a minimum is set. Recency is measured from the latest posting in the data.",Adopted,NB03 S1.10,2026-12-30T06:01:57+00:00
+D-51,Jobs are represented by TF-IDF on processed titles (unigrams and bigrams). Sentence-transformer embeddings are not used or evaluated: they add a large dependency for the free live app.,Adopted,NB03 S2; src/recommender.py,2026-12-30T06:02:13+00:00
+D-52,"TF-IDF min_df = 5: the smallest tested value with at most 40,000 terms, to keep rarer skills.",Adopted,NB03 S2.4,2026-12-30T06:02:13+00:00
+D-53,User input is validated once in src/recommender.py and all errors are returned together. At least one skill word must occur in job titles; a minimum pay needs a job type.,Adopted,NB03 S3; src/recommender.py build_preferences(),2026-12-30T06:02:18+00:00
+D-54,Final score = 0.7 relevance + 0.15 pay fit + 0.15 recency. Jobs below 0.15 relevance are never suggested; jobs without pay get a neutral pay fit of 0.5.,Adopted,NB03 S4; src/recommender.py recommend(),2026-12-30T06:02:30+00:00
+D-55,Weights chosen by proxy precision@10: keep the default unless another weighted option is better by more than 0.02. Result: Default weights.,Adopted,NB03 S5.7,2026-12-30T06:02:37+00:00
+D-56,"Monthly ingestion: an already-ingested file is skipped by content hash, and a stored job_id is replaced by the newer row. Files are ingested in month order.",Adopted,NB03 S6.5,2026-12-30T06:03:05+00:00
+D-57,Drift rules on full days only: weekday-balanced volume and median pay flagged above 10% relative change; shares above 2 percentage points.,Adopted,NB03 S6.9,2026-12-30T06:03:05+00:00

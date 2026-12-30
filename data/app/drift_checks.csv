@@ -1,0 +1,26 @@
+check,item,baseline,new,change,unit,threshold,flagged
+volume,jobs per day,6335.5,6157.285714285716,-0.028129474503083327,relative,0.1,False
+pay,median hourly midpoint,22.5,22.5,0.0,relative,0.1,False
+pay,median fixed budget,100.0,100.0,0.0,relative,0.1,False
+job type,hourly share,58.12034228891619,57.03148938596053,-1.088852902955658,percentage points,2.0,False
+category mix,Admin & Customer Support,7.771401513016224,7.388141064468087,-0.38326044854813723,percentage points,2.0,False
+category mix,"Data, AI & Analytics",4.588655760623245,4.789322539958527,0.20066677933528165,percentage points,2.0,False
+category mix,Design & Creative,14.233852328714613,14.522599816151583,0.28874748743696976,percentage points,2.0,False
+category mix,Digital Marketing,9.495247866331443,9.841591072662881,0.3463432063314382,percentage points,2.0,False
+category mix,"Finance, Accounting & Legal",2.776869567178146,2.940862092309008,0.16399252513086227,percentage points,2.0,False
+category mix,Other,11.18752607190773,11.216891251523164,0.029365179615433945,percentage points,2.0,False
+category mix,Sales & Lead Generation,4.435324757319864,4.379582849365438,-0.05574190795442657,percentage points,2.0,False
+category mix,Software & Mobile Development,10.6925826127152,10.999551067817263,0.30696845510206394,percentage points,2.0,False
+category mix,"Video, Audio & Animation",11.318308398254732,11.954422694590724,0.6361142963359914,percentage points,2.0,False
+category mix,Web Development,15.156093216230538,15.698374580462188,0.5422813642316502,percentage points,2.0,False
+category mix,Writing & Translation,8.344137907708266,6.268660970691142,-2.0754769370171235,percentage points,2.0,True
+country mix,United States,40.642862780026384,40.780856961655495,0.1379941816291108,percentage points,2.0,False
+country mix,United Kingdom,7.659785562082144,7.9282848652847155,0.26849930320257176,percentage points,2.0,False
+country mix,India,6.668771209849263,6.404053216278423,-0.2647179935708399,percentage points,2.0,False
+country mix,Australia,5.294429349357927,5.1327912892904735,-0.16163806006745318,percentage points,2.0,False
+country mix,Canada,4.685615071535677,4.840629075128444,0.1550140035927665,percentage points,2.0,False
+country mix,Pakistan,2.2559951294857776,1.998817099328027,-0.25717803015775065,percentage points,2.0,False
+country mix,Germany,1.9752641013788517,1.9546364718205982,-0.02062762955825348,percentage points,2.0,False
+country mix,Netherlands,1.853501245814402,1.807842773973335,-0.04565847184106708,percentage points,2.0,False
+country mix,United Arab Emirates,1.6043383654464074,1.6717379376198043,0.06739957217339687,percentage points,2.0,False
+country mix,France,1.3224799034916626,1.2634234285592127,-0.05905647493244981,percentage points,2.0,False
