@@ -1,13 +1,13 @@
 id,description,status,evidence,last_updated
-SC-01,"All eight tasks delivered, each traced to evidence in the traceability matrix.",In progress,NB02 S9: 6 of 8 tasks met; Tasks 5 and 6 are planned for NB03,2026-12-23T09:28:40+00:00
-SC-02,Every notebook section passes its QA gate.,In progress,NB01 sections 1-10 and NB02 sections 1-9 carry QA gates; NB03 pending,2026-12-23T09:28:40+00:00
+SC-01,"All eight tasks delivered, each traced to evidence in the traceability matrix.",Met,Traceability matrix: all eight tasks met (NB03 S9.2),2026-12-30T07:57:05+00:00
+SC-02,Every notebook section passes its QA gate.,Met,"QA gates passed in Notebooks 1, 2 and 3 (NB03 S9.7 and S9.13)",2026-12-30T07:57:05+00:00
 SC-03,Cleaned analytical dataset exported to Parquet with a recorded content hash.,Met,"NB01 S5.7: jobs_clean.parquet, 244,310 rows × 49 columns, content hash c849e3bd57f5…",2026-12-23T07:01:19+00:00
 SC-04,"Task 1: keyword–pay relationships reported separately for hourly and fixed jobs, with effect sizes, confidence intervals and multiple-comparison correction.",Met,"NB02 S3: 962 keyword tests with effect sizes, intervals and Holm correction; Hourly: best test R² 0.243; Fixed-price: best test R² 0.155",2026-12-23T09:26:09+00:00
 SC-05,Task 2: ranked list of emerging categories with growth metrics and trend significance.,Met,"NB02 S4: 10 categories and 79 title clusters ranked by share growth with trend tests; emerging: 0 categories, 1 clusters",2026-12-23T09:26:18+00:00
 SC-06,Task 3: forecasting models compared with naive and seasonal-naive baselines using rolling-origin MAE and RMSE; best model and its margin over the baseline reported.,Met,"NB02 S5: 7 methods, rolling-origin MAE, RMSE and MAPE; selected Random forest, 14.4% margin over best baseline (Seasonal naive) at 7 days",2026-12-23T09:28:11+00:00
 SC-07,Task 4: interactive choropleth of hourly rates for countries meeting the minimum sample size.,Met,NB02 S6: interactive choropleth and intervals for 79 countries with at least 50 hourly postings,2026-12-23T09:28:19+00:00
 SC-08,"Task 5: recommender returns ranked, explained results through the Flask API and the Streamlit UI; API documented in docs/API.md.",Met,"api/app.py, streamlit_app.py, docs/API.md; scripts/check_integration.py",2026-12-30T07:44:57+00:00
-SC-09,Task 6: pipeline ingests a new monthly file incrementally and updates dashboard KPIs and drift checks.,Met,NB03 S6,2026-12-30T07:43:31+00:00
+SC-09,Task 6: pipeline ingests a new monthly file incrementally and updates dashboard KPIs and drift checks.,Met,NB03 S6,2026-12-30T07:57:04+00:00
 SC-10,Task 7: remote and freelance proxy analysis with short-horizon forecasts and stated limitations.,Met,NB02 S7: 7 indicators with trend tests; 6 forecast 14 days ahead with Exponential smoothing; limitations L-04 and L-15,2026-12-23T09:28:33+00:00
 SC-11,"Task 8: conservative, base and optimistic scenarios with uncertainty.",Met,"NB02 S8: conservative, base and optimistic scenarios with ranges for total, 10 categories and 5 technology themes over 8 weeks",2026-12-23T09:28:38+00:00
 SC-12,pytest suite and ruff pass in GitHub Actions CI.,Met,GitHub Actions CI: ruff and pytest passed,2026-12-30T07:27:58+00:00

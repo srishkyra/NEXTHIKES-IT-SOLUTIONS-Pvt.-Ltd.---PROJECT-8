@@ -5816,10 +5816,10 @@
   },
   "task5": {
     "_updated_at": {
-      "representation": "2026-12-30T07:43:03+00:00",
-      "profile": "2026-12-30T07:43:07+00:00",
-      "algorithm": "2026-12-30T07:43:13+00:00",
-      "evaluation": "2026-12-30T07:43:17+00:00",
+      "representation": "2026-12-30T07:56:36+00:00",
+      "profile": "2026-12-30T07:56:39+00:00",
+      "algorithm": "2026-12-30T07:56:45+00:00",
+      "evaluation": "2026-12-30T07:56:49+00:00",
       "integration": "2026-12-30T07:44:57+00:00",
       "docker": "2026-12-30T06:10:14+00:00"
     },
@@ -6092,7 +6092,7 @@
           "mean relevance in results": 0.5434513108015832
         }
       ],
-      "query_seconds_max": 0.122
+      "query_seconds_max": 0.13
     },
     "evaluation": {
       "queries": 20,
@@ -6304,12 +6304,12 @@
   },
   "task6": {
     "_updated_at": {
-      "ingestion": "2026-12-30T07:43:32+00:00",
-      "duplicate_tests": "2026-12-30T07:43:32+00:00",
-      "reconciliation": "2026-12-30T07:43:32+00:00",
-      "kpi_monthly": "2026-12-30T07:43:32+00:00",
-      "drift": "2026-12-30T07:43:32+00:00",
-      "drift_flagged": "2026-12-30T07:43:32+00:00"
+      "ingestion": "2026-12-30T07:57:04+00:00",
+      "duplicate_tests": "2026-12-30T07:57:04+00:00",
+      "reconciliation": "2026-12-30T07:57:04+00:00",
+      "kpi_monthly": "2026-12-30T07:57:04+00:00",
+      "drift": "2026-12-30T07:57:04+00:00",
+      "drift_flagged": "2026-12-30T07:57:04+00:00"
     },
     "ingestion": [
       {
@@ -7731,12 +7731,15 @@
     },
     "nb03": {
       "_updated_at": {
-        "notebook": "2026-12-30T07:42:54+00:00",
-        "author": "2026-12-30T07:42:54+00:00",
-        "environment": "2026-12-30T07:42:54+00:00",
-        "seed": "2026-12-30T07:42:54+00:00",
-        "input_content_hash": "2026-12-30T07:42:54+00:00",
-        "parameters": "2026-12-30T07:42:54+00:00"
+        "notebook": "2026-12-30T07:56:25+00:00",
+        "author": "2026-12-30T07:56:25+00:00",
+        "environment": "2026-12-30T07:56:25+00:00",
+        "seed": "2026-12-30T07:56:25+00:00",
+        "input_content_hash": "2026-12-30T07:56:25+00:00",
+        "parameters": "2026-12-30T07:56:25+00:00",
+        "scorecard": "2026-12-30T07:57:06+00:00",
+        "completed": "2026-12-30T07:57:07+00:00",
+        "sections_passed": "2026-12-30T07:57:07+00:00"
       },
       "notebook": "NextHikes Solutions - Notebook 3",
       "author": "Srishti Sharma",
@@ -7771,7 +7774,86 @@
         },
         "recency_half_life_days": 7,
         "recency_reference": "2024-03-24T14:16:47+00:00"
-      }
+      },
+      "scorecard": [
+        {
+          "component": "Notebook 1",
+          "status": "Complete",
+          "evidence": "10 QA gates passed"
+        },
+        {
+          "component": "Notebook 2",
+          "status": "Complete",
+          "evidence": "9 QA gates passed"
+        },
+        {
+          "component": "Notebook 3",
+          "status": "Complete",
+          "evidence": "8 QA gates passed"
+        },
+        {
+          "component": "Eight tasks",
+          "status": "Complete",
+          "evidence": "Traceability matrix"
+        },
+        {
+          "component": "Requirements",
+          "status": "Complete",
+          "evidence": "17 requirements"
+        },
+        {
+          "component": "Recommendation engine",
+          "status": "Complete",
+          "evidence": "src/recommender.py; NB03 S3-S5"
+        },
+        {
+          "component": "Flask API and Streamlit app",
+          "status": "Complete",
+          "evidence": "scripts/check_integration.py"
+        },
+        {
+          "component": "Monthly dashboard",
+          "status": "Complete",
+          "evidence": "src/pipeline.py; NB03 S6"
+        },
+        {
+          "component": "Docker",
+          "status": "Complete",
+          "evidence": "scripts/smoke_test.py"
+        },
+        {
+          "component": "Tests and CI",
+          "status": "Complete",
+          "evidence": "GitHub Actions"
+        },
+        {
+          "component": "Live app",
+          "status": "Complete",
+          "evidence": "Streamlit Community Cloud"
+        },
+        {
+          "component": "Documentation",
+          "status": "Complete",
+          "evidence": "README.md, docs/API.md, docs/DEPLOYMENT.md, requirements.txt"
+        },
+        {
+          "component": "Reproducibility",
+          "status": "Complete",
+          "evidence": "Seed 42; pinned requirements; matching content hash"
+        }
+      ],
+      "completed": true,
+      "sections_passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     }
   }
 }
