@@ -1,0 +1,28 @@
+area,check,passed,detail
+files,required files exist,True,
+notebooks,exactly three notebooks,True,
+NextHikes Solutions - Notebook 1.ipynb,"all cells run, top to bottom",True,
+NextHikes Solutions - Notebook 1.ipynb,no errors,True,
+NextHikes Solutions - Notebook 1.ipynb,no warnings,True,
+NextHikes Solutions - Notebook 1.ipynb,every QA gate passed,True,
+NextHikes Solutions - Notebook 1.ipynb,no unwritten observations,True,
+NextHikes Solutions - Notebook 2.ipynb,"all cells run, top to bottom",True,
+NextHikes Solutions - Notebook 2.ipynb,no errors,True,
+NextHikes Solutions - Notebook 2.ipynb,no warnings,True,
+NextHikes Solutions - Notebook 2.ipynb,every QA gate passed,True,
+NextHikes Solutions - Notebook 2.ipynb,no unwritten observations,True,
+NextHikes Solutions - Notebook 3.ipynb,"all cells run, top to bottom",True,
+NextHikes Solutions - Notebook 3.ipynb,no errors,True,
+NextHikes Solutions - Notebook 3.ipynb,no warnings,False,stderr output
+NextHikes Solutions - Notebook 3.ipynb,every QA gate passed,True,
+NextHikes Solutions - Notebook 3.ipynb,no unwritten observations,False,8 placeholder(s)
+consistency,processed data matches its recorded hash,True,
+consistency,nb02 used the same data,True,
+consistency,nb03 used the same data,True,
+consistency,dashboard KPIs match results.json,True,
+consistency,dashboard drift flags match results.json,True,
+consistency,README matches results.json,False,run: python -m scripts.make_readme
+git,"no raw, secret or local files committed",True,
+git,no file above 50 MB,True,
+git,required files committed,True,
+git,nothing left to commit,False,8 change(s)

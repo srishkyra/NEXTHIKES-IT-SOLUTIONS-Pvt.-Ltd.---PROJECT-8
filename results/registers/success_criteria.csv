@@ -7,10 +7,10 @@ SC-05,Task 2: ranked list of emerging categories with growth metrics and trend s
 SC-06,Task 3: forecasting models compared with naive and seasonal-naive baselines using rolling-origin MAE and RMSE; best model and its margin over the baseline reported.,Met,"NB02 S5: 7 methods, rolling-origin MAE, RMSE and MAPE; selected Random forest, 14.4% margin over best baseline (Seasonal naive) at 7 days",2026-12-23T09:28:11+00:00
 SC-07,Task 4: interactive choropleth of hourly rates for countries meeting the minimum sample size.,Met,NB02 S6: interactive choropleth and intervals for 79 countries with at least 50 hourly postings,2026-12-23T09:28:19+00:00
 SC-08,"Task 5: recommender returns ranked, explained results through the Flask API and the Streamlit UI; API documented in docs/API.md.",Met,"api/app.py, streamlit_app.py, docs/API.md; scripts/check_integration.py",2026-12-30T07:14:25+00:00
-SC-09,Task 6: pipeline ingests a new monthly file incrementally and updates dashboard KPIs and drift checks.,Met,NB03 S6,2026-12-30T06:03:05+00:00
+SC-09,Task 6: pipeline ingests a new monthly file incrementally and updates dashboard KPIs and drift checks.,Met,NB03 S6,2026-12-30T07:39:44+00:00
 SC-10,Task 7: remote and freelance proxy analysis with short-horizon forecasts and stated limitations.,Met,NB02 S7: 7 indicators with trend tests; 6 forecast 14 days ahead with Exponential smoothing; limitations L-04 and L-15,2026-12-23T09:28:33+00:00
 SC-11,"Task 8: conservative, base and optimistic scenarios with uncertainty.",Met,"NB02 S8: conservative, base and optimistic scenarios with ranges for total, 10 categories and 5 technology themes over 8 weeks",2026-12-23T09:28:38+00:00
 SC-12,pytest suite and ruff pass in GitHub Actions CI.,Met,GitHub Actions CI: ruff and pytest passed,2026-12-30T07:27:58+00:00
 SC-13,"Docker Compose stack starts; /health, /categories and /recommend respond correctly.",Met,docker-compose.yml; scripts/smoke_test.py,2026-12-30T06:10:14+00:00
 SC-14,Live Streamlit app passes the post-deployment smoke tests.,Pending,,2026-12-23T07:00:54+00:00
-SC-15,"Every headline number in the notebooks, README, dashboard and API matches results.json.",Pending,,2026-12-23T07:00:54+00:00
+SC-15,"Every headline number in the notebooks, README, dashboard and API matches results.json.",Met,scripts/verify_project.py consistency checks,2026-12-30T07:28:56+00:00
