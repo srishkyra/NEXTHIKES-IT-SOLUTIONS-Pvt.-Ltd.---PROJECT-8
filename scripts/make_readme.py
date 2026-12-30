@@ -115,12 +115,13 @@ def pipeline_summary(task6):
     ])
 
 
-def main():
+def render(live_app):
+    """Build the README text from the current results."""
     data = results.load_results()
     limitations = results.load_register("limitations")
     notebooks = sorted(path.name for path in (config.PROJECT_ROOT / "notebooks").glob("*.ipynb"))
-    text = TEMPLATE.format(
-        live_app=sys.argv[1] if len(sys.argv) > 1 else "not deployed yet",
+    return TEMPLATE.format(
+        live_app=live_app,
         rows=data["dataset"]["processed"]["rows"],
         raw_name=config.RAW_CSV_NAME,
         task_table=task_table(),
@@ -129,6 +130,11 @@ def main():
         notebooks="\n".join(f"{number}. `notebooks/{name}`" for number, name in enumerate(notebooks, 1)),
         limitations="\n".join(f"- {text}" for text in limitations["description"]),
     )
+
+
+def main():
+    text = render(sys.argv[1] if len(sys.argv) > 1 else "not deployed yet")
+    notebooks = list((config.PROJECT_ROOT / "notebooks").glob("*.ipynb"))
     (config.PROJECT_ROOT / "README.md").write_text(text, encoding="utf-8")
     print(f"README.md written: {len(text.splitlines())} lines, {len(notebooks)} notebooks listed")
 
