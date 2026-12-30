@@ -59,6 +59,7 @@ def style():
 .st-key-filters {{border-top:7px solid {palette.FOREST_GREEN};}}
 [class*="st-key-kpi"] [data-testid="stMetric"] * {{color:{palette.SOFT_IVORY} !important;}}
 [class*="st-key-kpi"] [data-testid="stMetricDelta"] {{background:transparent;}}
+[data-testid="stProgressBarTrack"] {{background:{palette.CHAMPAGNE}; height:.6rem;}}
 {kpis}</style>""", unsafe_allow_html=True)
     st.markdown(
         '<div class="hero"><div class="hero-text">'
@@ -108,7 +109,7 @@ def overview_tab(index, tables):
     st.write("This project studies Upwork job postings, suggests jobs for a set of skills and tracks the market.")
     facts = (
         ("Job postings", f"{len(index.jobs):,}"),
-        ("Categories", f"{len(categories.CATEGORY_NAMES)}"),
+        ("Categories", f"{len(categories.CATEGORY_NAMES)} + Other"),
         ("Client countries", f"{len(recommender.available_countries(index))}"),
         ("Latest posting", f"{index.jobs['published_date'].max():%d %b %Y}"),
     )
@@ -221,15 +222,15 @@ def show_chart(column, key, figure):
 def kpi_row(monthly):
     previous, latest = monthly.iloc[-2], monthly.iloc[-1]
     cards = [
-        ("Jobs per full day", "jobs_per_full_day", "{:,.0f}"),
-        ("Hourly share (%)", "hourly_share_pct", "{:.1f}"),
-        ("Median hourly midpoint ($)", "median_hourly_mid", "{:.2f}"),
-        ("Median fixed budget ($)", "median_budget", "{:,.0f}"),
+        ("Jobs per full day", "jobs_per_full_day", "{:,.0f}", "{:+,.0f}"),
+        ("Hourly share (%)", "hourly_share_pct", "{:.1f}", "{:+,.1f}"),
+        ("Median hourly midpoint ($)", "median_hourly_mid", "{:.2f}", "{:+,.2f}"),
+        ("Median fixed budget ($)", "median_budget", "{:,.0f}", "{:+,.0f}"),
     ]
-    for number, (column, (label, name, pattern)) in enumerate(zip(st.columns(len(cards)), cards)):
+    for number, (column, (label, name, pattern, step)) in enumerate(zip(st.columns(len(cards)), cards)):
         change = latest[name] - previous[name]
         same = abs(change) < 0.05
-        delta = f"No change vs {previous['month']}" if same else f"{change:+,.1f} vs {previous['month']}"
+        delta = f"No change vs {previous['month']}" if same else f"{step.format(change)} vs {previous['month']}"
         with column.container(key=f"kpi{number}"):
             st.metric(label, pattern.format(latest[name]), delta, delta_color="off",
                       delta_arrow="off" if same else "auto")
@@ -280,6 +281,8 @@ def demand_section(tables, latest_month, previous_month):
     show_chart(st, "daily", figure)
 
     colours = palette.category_colours(categories.CATEGORY_ORDER, categories.OTHER)
+    # A brighter green, so it is easy to tell apart from the navy line.
+    colours = {name: "#4F9A5E" if value == palette.FOREST_GREEN else value for name, value in colours.items()}
     chosen = st.multiselect("Categories to compare", list(categories.CATEGORY_ORDER),
                             default=list(categories.CATEGORY_ORDER)[:4])
     trend = tables["category_weekly"]
