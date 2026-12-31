@@ -10,12 +10,12 @@ L-08,"There is no client identifier, so reposts of the same job by the same clie
 L-09,Placeholder and commission-based pay values cannot be reliably separated from genuine high offers; winsorisation limits their influence but does not remove them.,Logged,NB01 S4.4,2026-12-23T07:01:02+00:00
 L-10,"Country, category and weekday together explain only 10.7% of the variation in log hourly pay; most variation comes from job details not in the data (skills, seniority, scope).",Logged,NB01 S8.7,2026-12-23T07:01:36+00:00
 L-11,"Short collection gaps inside the trend window (17 Feb, 18 Feb, 20 Feb) slightly undercount those days; 13 Feb (from 08:00 UTC), 15 Feb (from 18:00 UTC) and 24 Mar (to 14:00 UTC) are partial days.",Logged,NB01 S9.4,2026-12-23T07:01:37+00:00
-L-12,Title preprocessing is designed for English; non-English titles may be grouped by language or left unclustered.,Logged,NB02 S2.2 and S2.7,2026-12-23T09:24:12+00:00
-L-13,Five full weeks cannot separate lasting emergence from short-term movement; growth results describe this window only.,Logged,NB02 S4,2026-12-23T09:26:18+00:00
-L-14,"Forecasts rest on 37 days; the 14-day test has only 3 origins, the model is selected on the same test windows, and the 80% ranges are approximate.",Logged,NB02 S5,2026-12-23T09:28:11+00:00
-L-15,"Title wording shows what clients chose to mention, not the actual working arrangement; a title without remote wording is not evidence of on-site work.",Logged,NB02 S7,2026-12-23T09:28:33+00:00
-L-16,"Scenarios beyond 14 days are assumption-based, cannot be validated with this data and have no probability attached; yearly seasonality and external events are not covered.",Logged,NB02 S8,2026-12-23T09:28:38+00:00
-L-17,"The data does not show whether a job is still open, and postings date from February and March 2024 or earlier, so recommendations demonstrate the method and are not live vacancies.",Logged,NB03 S1.8,2026-12-30T07:56:25+00:00
-L-18,"Matching is by words, not meaning: a job that describes the same work with different words may be missed.",Logged,NB03 S2,2026-12-30T07:56:36+00:00
-L-19,"Recommender evaluation is a proxy: categories are derived from title words, the same queries choose and report the weights, and there is no real user feedback.",Logged,NB03 S5,2026-12-30T07:56:49+00:00
-L-20,"Monthly updates are simulated by splitting one extract into February and March, so only one month-to-month comparison is possible.",Logged,NB03 S6,2026-12-30T07:57:04+00:00
+L-12,Title preprocessing is designed for English; non-English titles may be grouped by language or left unclustered.,Logged,NB02 S2.2 and S2.7,2026-12-31T05:31:11+00:00
+L-13,Five full weeks cannot separate lasting emergence from short-term movement; growth results describe this window only.,Logged,NB02 S4,2026-12-31T05:33:17+00:00
+L-14,"Forecasts rest on 37 days; the 14-day test has only 3 origins, the model is selected on the same test windows, and the 80% ranges are approximate.",Logged,NB02 S5,2026-12-31T05:34:57+00:00
+L-15,"Title wording shows what clients chose to mention, not the actual working arrangement; a title without remote wording is not evidence of on-site work.",Logged,NB02 S7,2026-12-31T05:35:11+00:00
+L-16,"Scenarios beyond 14 days are assumption-based, cannot be validated with this data and have no probability attached; yearly seasonality and external events are not covered.",Logged,NB02 S8,2026-12-31T05:35:15+00:00
+L-17,"The data does not show whether a job is still open, and postings date from February and March 2024 or earlier, so recommendations demonstrate the method and are not live vacancies.",Logged,NB03 S1.8,2026-12-31T05:37:47+00:00
+L-18,"Matching is by words, not meaning: a job that describes the same work with different words may be missed.",Logged,NB03 S2,2026-12-31T05:37:57+00:00
+L-19,"Recommender evaluation is a proxy: categories are derived from title words, the same queries choose and report the weights, and there is no real user feedback.",Logged,NB03 S5,2026-12-31T05:38:12+00:00
+L-20,"Monthly updates are simulated by splitting one extract into February and March, so only one month-to-month comparison is possible.",Logged,NB03 S6,2026-12-31T05:38:28+00:00

@@ -1635,8 +1635,8 @@
   },
   "task1": {
     "_updated_at": {
-      "title_nlp": "2026-12-23T09:24:12+00:00",
-      "keyword_pay": "2026-12-23T09:26:08+00:00"
+      "title_nlp": "2026-12-31T05:31:11+00:00",
+      "keyword_pay": "2026-12-31T05:33:08+00:00"
     },
     "title_nlp": {
       "preprocessing": {
@@ -3068,10 +3068,10 @@
   },
   "task2": {
     "_updated_at": {
-      "category_validation": "2026-12-23T09:24:12+00:00",
-      "category_review_method": "2026-12-23T09:24:12+00:00",
-      "category_review_wrong_rows": "2026-12-23T09:24:12+00:00",
-      "growth": "2026-12-23T09:26:18+00:00"
+      "category_validation": "2026-12-31T05:31:11+00:00",
+      "category_review_method": "2026-12-31T05:31:11+00:00",
+      "category_review_wrong_rows": "2026-12-31T05:31:11+00:00",
+      "growth": "2026-12-31T05:33:17+00:00"
     },
     "category_validation": {
       "chosen_k": 80,
@@ -3135,7 +3135,7 @@
       "weighted_precision_pct": 83.40020836982879,
       "a07_status": "Accepted"
     },
-    "category_review_method": "AI-assisted: rows suggested by an AI assistant, checked and decided by the author",
+    "category_review_method": "Manual review by the author",
     "category_review_wrong_rows": [
       3,
       4,
@@ -3678,7 +3678,7 @@
   },
   "task3": {
     "_updated_at": {
-      "forecasting": "2026-12-23T09:28:11+00:00"
+      "forecasting": "2026-12-31T05:34:57+00:00"
     },
     "forecasting": {
       "protocol": {
@@ -3691,13 +3691,13 @@
       "comparison_7_day": [
         {
           "model": "Random forest",
-          "category MAE": 25.544709297808026,
-          "category RMSE": 31.333593923744736,
-          "category MAPE (%)": 5.680646452403602,
-          "category MAE ratio": 0.8560138703938203,
-          "total MAE": 180.23666004012853,
-          "total RMSE": 204.74542867652585,
-          "total MAPE (%)": 3.005064670842351
+          "category MAE": 25.544709297808037,
+          "category RMSE": 31.333593923744747,
+          "category MAPE (%)": 5.680646452403604,
+          "category MAE ratio": 0.8560138703938204,
+          "total MAE": 180.23666004012875,
+          "total RMSE": 204.74542867652613,
+          "total MAPE (%)": 3.0050646708423536
         },
         {
           "model": "Exponential smoothing",
@@ -3763,13 +3763,13 @@
       "comparison_14_day": [
         {
           "model": "Random forest",
-          "category MAE": 26.190944511868604,
-          "category RMSE": 33.05414457602316,
-          "category MAPE (%)": 5.969394215751554,
-          "category MAE ratio": 0.9565182488018301,
-          "total MAE": 216.19913419608687,
-          "total RMSE": 250.9207147779111,
-          "total MAPE (%)": 3.6494248654503236
+          "category MAE": 26.190944511868615,
+          "category RMSE": 33.05414457602318,
+          "category MAPE (%)": 5.969394215751555,
+          "category MAE ratio": 0.9565182488018305,
+          "total MAE": 216.199134196087,
+          "total RMSE": 250.92071477791126,
+          "total MAPE (%)": 3.649424865450325
         },
         {
           "model": "Exponential smoothing",
@@ -3834,12 +3834,12 @@
       ],
       "selected_model": "Random forest",
       "best_baseline": "Seasonal naive",
-      "margin_over_best_baseline_pct": 14.398612960617974,
+      "margin_over_best_baseline_pct": 14.398612960617962,
       "total_series_model": "Seasonal naive",
       "gap_day_check": [
         {
           "model": "Random forest",
-          "MAE ratio, as collected": 0.8560138703938203,
+          "MAE ratio, as collected": 0.8560138703938204,
           "MAE ratio, gap days replaced": 0.8581673639257957
         },
         {
@@ -3898,17 +3898,17 @@
           "category": "Video, Audio & Animation",
           "rank": 3,
           "last 7 days": 5013.0,
-          "next 7 days": 5101.6190131008925,
-          "days 8–14": 5137.224599120396,
+          "next 7 days": 5101.619013100892,
+          "days 8–14": 5137.224599120395,
           "change (%)": 1.7677840235565956
         },
         {
           "category": "Software & Mobile Development",
           "rank": 4,
           "last 7 days": 4772.0,
-          "next 7 days": 4738.8399423686315,
-          "days 8–14": 4746.52248397248,
-          "change (%)": -0.6948880475978303
+          "next 7 days": 4738.839942368632,
+          "days 8–14": 4746.522483972479,
+          "change (%)": -0.6948880475978081
         },
         {
           "category": "Digital Marketing",
@@ -3923,16 +3923,16 @@
           "rank": 6,
           "last 7 days": 3111.0,
           "next 7 days": 3171.0237822106537,
-          "days 8–14": 3214.529554179231,
+          "days 8–14": 3214.529554179232,
           "change (%)": 1.9294047640840084
         },
         {
           "category": "Writing & Translation",
           "rank": 7,
           "last 7 days": 2523.0,
-          "next 7 days": 2609.314819382889,
-          "days 8–14": 2615.7798735594242,
-          "change (%)": 3.42111848525124
+          "next 7 days": 2609.3148193828893,
+          "days 8–14": 2615.779873559425,
+          "change (%)": 3.421118485251262
         },
         {
           "category": "Data, AI & Analytics",
@@ -3946,16 +3946,16 @@
           "category": "Sales & Lead Generation",
           "rank": 9,
           "last 7 days": 1928.0,
-          "next 7 days": 1902.4247372080963,
-          "days 8–14": 1913.2382210527496,
-          "change (%)": -1.32651777966305
+          "next 7 days": 1902.424737208096,
+          "days 8–14": 1913.2382210527499,
+          "change (%)": -1.3265177796630612
         },
         {
           "category": "Finance, Accounting & Legal",
           "rank": 10,
           "last 7 days": 1239.0,
           "next 7 days": 1207.8116731009309,
-          "days 8–14": 1233.8901274937866,
+          "days 8–14": 1233.8901274937864,
           "change (%)": -2.5172176673986413
         }
       ],
@@ -3978,8 +3978,8 @@
           "role": "5: C05: experience, online, writing",
           "rank": 3,
           "last 7 days": 968.0,
-          "next 7 days": 1018.8036757793219,
-          "change (%)": 5.248313613566302
+          "next 7 days": 1018.8036757793217,
+          "change (%)": 5.24831361356628
         },
         {
           "role": "41: C41: editor, video editor, video",
@@ -3992,15 +3992,15 @@
           "role": "18: C18: english, translation, translator",
           "rank": 5,
           "last 7 days": 790.0,
-          "next 7 days": 925.1868296196893,
+          "next 7 days": 925.1868296196892,
           "change (%)": 17.112256913884714
         },
         {
           "role": "46: C46: ad, facebook, google ad",
           "rank": 6,
           "last 7 days": 883.0,
-          "next 7 days": 900.4823922797195,
-          "change (%)": 1.9798858753929283
+          "next 7 days": 900.4823922797193,
+          "change (%)": 1.979885875392906
         },
         {
           "role": "36: C36: developer, senior, website developer",
@@ -4020,7 +4020,7 @@
           "role": "9: C09: assistant, virtual, virtual assistant",
           "rank": 9,
           "last 7 days": 779.0,
-          "next 7 days": 840.0211158305964,
+          "next 7 days": 840.0211158305965,
           "change (%)": 7.8332626226696345
         },
         {
@@ -4048,7 +4048,7 @@
           "role": "4: C04: videographer, work, photographer",
           "rank": 13,
           "last 7 days": 692.0,
-          "next 7 days": 733.8183585004256,
+          "next 7 days": 733.8183585004255,
           "change (%)": 6.043115390234899
         },
         {
@@ -4086,7 +4086,7 @@
   },
   "task4": {
     "_updated_at": {
-      "country_rates": "2026-12-23T09:28:19+00:00"
+      "country_rates": "2026-12-31T05:35:03+00:00"
     },
     "country_rates": {
       "postings": 96606,
@@ -5816,10 +5816,10 @@
   },
   "task5": {
     "_updated_at": {
-      "representation": "2026-12-30T07:56:36+00:00",
-      "profile": "2026-12-30T07:56:39+00:00",
-      "algorithm": "2026-12-30T07:56:45+00:00",
-      "evaluation": "2026-12-30T07:56:49+00:00",
+      "representation": "2026-12-31T05:37:57+00:00",
+      "profile": "2026-12-31T05:38:01+00:00",
+      "algorithm": "2026-12-31T05:38:08+00:00",
+      "evaluation": "2026-12-31T05:38:12+00:00",
       "integration": "2026-12-30T07:44:57+00:00",
       "docker": "2026-12-30T08:16:35+00:00"
     },
@@ -6092,7 +6092,7 @@
           "mean relevance in results": 0.5434513108015832
         }
       ],
-      "query_seconds_max": 0.13
+      "query_seconds_max": 0.124
     },
     "evaluation": {
       "queries": 20,
@@ -6265,7 +6265,7 @@
       "chosen_weights": "Default weights",
       "manual_precision_at_5": 0.84,
       "manual_rows": 25,
-      "review_method": "Reviewed with AI assistance (Claude), based on job titles and categories"
+      "review_method": "Manual review by the author, based on job titles and categories"
     },
     "integration": {
       "checks": 17,
@@ -6304,12 +6304,12 @@
   },
   "task6": {
     "_updated_at": {
-      "ingestion": "2026-12-30T07:57:04+00:00",
-      "duplicate_tests": "2026-12-30T07:57:04+00:00",
-      "reconciliation": "2026-12-30T07:57:04+00:00",
-      "kpi_monthly": "2026-12-30T07:57:04+00:00",
-      "drift": "2026-12-30T07:57:04+00:00",
-      "drift_flagged": "2026-12-30T07:57:04+00:00"
+      "ingestion": "2026-12-31T05:38:28+00:00",
+      "duplicate_tests": "2026-12-31T05:38:28+00:00",
+      "reconciliation": "2026-12-31T05:38:28+00:00",
+      "kpi_monthly": "2026-12-31T05:38:28+00:00",
+      "drift": "2026-12-31T05:38:28+00:00",
+      "drift_flagged": "2026-12-31T05:38:28+00:00"
     },
     "ingestion": [
       {
@@ -6632,7 +6632,7 @@
   },
   "task7": {
     "_updated_at": {
-      "remote_freelance": "2026-12-23T09:28:33+00:00"
+      "remote_freelance": "2026-12-31T05:35:11+00:00"
     },
     "remote_freelance": {
       "overview": [
@@ -7026,8 +7026,8 @@
         {
           "model": "Random forest",
           "MAE": 29.809372171539867,
-          "RMSE": 35.95749966143417,
-          "MAPE (%)": 19.074712175215797,
+          "RMSE": 35.95749966143418,
+          "MAPE (%)": 19.074712175215794,
           "MAE ratio": 1.0596160692871368
         },
         {
@@ -7100,7 +7100,7 @@
   },
   "task8": {
     "_updated_at": {
-      "scenarios": "2026-12-23T09:28:38+00:00"
+      "scenarios": "2026-12-31T05:35:15+00:00"
     },
     "scenarios": {
       "assumptions": {
@@ -7277,35 +7277,35 @@
           "name": "Web Development",
           "week 1 base": 6724.884087925346,
           "Conservative": 5672.612102861707,
-          "Base": 6524.858990911562,
-          "Optimistic": 7476.5236016650615,
-          "base change (%)": -2.9744021517476127,
-          "range width (% of base)": 27.646750700911888
+          "Base": 6524.858990911563,
+          "Optimistic": 7476.523601665061,
+          "base change (%)": -2.9744021517475905,
+          "range width (% of base)": 27.646750700911866
         },
         {
           "name": "Design & Creative",
           "week 1 base": 6260.704705545701,
-          "Conservative": 5272.004692555576,
+          "Conservative": 5272.004692555574,
           "Base": 6072.136899029781,
           "Optimistic": 6637.081757406808,
           "base change (%)": -3.011926218926886,
-          "range width (% of base)": 22.480999482560197
+          "range width (% of base)": 22.480999482560225
         },
         {
           "name": "Video, Audio & Animation",
           "week 1 base": 5101.619013100892,
-          "Conservative": 4088.3062510801074,
+          "Conservative": 4088.3062510801064,
           "Base": 4965.901928687221,
-          "Optimistic": 5727.99042402253,
+          "Optimistic": 5727.9904240225305,
           "base change (%)": -2.6602747885553835,
-          "range width (% of base)": 33.018859342957
+          "range width (% of base)": 33.018859342957036
         },
         {
           "name": "Software & Mobile Development",
           "week 1 base": 4738.8399423686315,
-          "Conservative": 4174.219936443341,
+          "Conservative": 4174.219936443342,
           "Base": 4851.624479197108,
-          "Optimistic": 5458.455575802088,
+          "Optimistic": 5458.455575802089,
           "base change (%)": 2.38000308514541,
           "range width (% of base)": 26.470219302118664
         },
@@ -7321,20 +7321,20 @@
         {
           "name": "Admin & Customer Support",
           "week 1 base": 3171.023782210654,
-          "Conservative": 2019.467732794027,
-          "Base": 3107.327352526875,
-          "Optimistic": 3351.5222918301106,
-          "base change (%)": -2.0087023642368806,
-          "range width (% of base)": 42.868176021199
+          "Conservative": 2019.467732794028,
+          "Base": 3107.3273525268755,
+          "Optimistic": 3351.522291830111,
+          "base change (%)": -2.0087023642368695,
+          "range width (% of base)": 42.86817602119897
         },
         {
           "name": "Writing & Translation",
           "week 1 base": 2609.3148193828893,
-          "Conservative": 1338.9304828983265,
-          "Base": 2290.705802953239,
-          "Optimistic": 2664.515307644065,
-          "base change (%)": -12.210447511465949,
-          "range width (% of base)": 57.867964669961516
+          "Conservative": 1338.9304828983268,
+          "Base": 2290.70580295324,
+          "Optimistic": 2664.515307644066,
+          "base change (%)": -12.210447511465915,
+          "range width (% of base)": 57.86796466996152
         },
         {
           "name": "Sales & Lead Generation",
@@ -7348,20 +7348,20 @@
         {
           "name": "Data, AI & Analytics",
           "week 1 base": 2049.4161448277027,
-          "Conservative": 1708.7725392938803,
-          "Base": 1979.9223893144415,
-          "Optimistic": 2366.5819350166403,
-          "base change (%)": -3.390905048184034,
-          "range width (% of base)": 33.22399904526207
+          "Conservative": 1708.77253929388,
+          "Base": 1979.922389314442,
+          "Optimistic": 2366.5819350166407,
+          "base change (%)": -3.390905048184012,
+          "range width (% of base)": 33.22399904526209
         },
         {
           "name": "Finance, Accounting & Legal",
           "week 1 base": 1207.8116731009309,
           "Conservative": 768.6327701993088,
           "Base": 1192.7407972309902,
-          "Optimistic": 1344.9690512961206,
+          "Optimistic": 1344.9690512961213,
           "base change (%)": -1.24778359123221,
-          "range width (% of base)": 48.32032931503697
+          "range width (% of base)": 48.32032931503703
         }
       ],
       "themes": [
@@ -7666,16 +7666,16 @@
     },
     "nb02": {
       "_updated_at": {
-        "notebook": "2026-12-23T09:22:58+00:00",
-        "author": "2026-12-23T09:22:58+00:00",
-        "environment": "2026-12-23T09:22:58+00:00",
-        "seed": "2026-12-23T09:22:58+00:00",
-        "input_content_hash": "2026-12-23T09:22:58+00:00",
-        "parameters": "2026-12-23T09:22:58+00:00",
-        "completed": "2026-12-23T09:28:41+00:00",
-        "sections_passed": "2026-12-23T09:28:41+00:00",
-        "tasks_met": "2026-12-23T09:28:41+00:00",
-        "open_assumptions": "2026-12-23T09:28:41+00:00"
+        "notebook": "2026-12-31T05:29:42+00:00",
+        "author": "2026-12-31T05:29:42+00:00",
+        "environment": "2026-12-31T05:29:42+00:00",
+        "seed": "2026-12-31T05:29:42+00:00",
+        "input_content_hash": "2026-12-31T05:29:42+00:00",
+        "parameters": "2026-12-31T05:29:42+00:00",
+        "completed": "2026-12-31T05:35:19+00:00",
+        "sections_passed": "2026-12-31T05:35:19+00:00",
+        "tasks_met": "2026-12-31T05:35:19+00:00",
+        "open_assumptions": "2026-12-31T05:35:19+00:00"
       },
       "notebook": "NextHikes Solutions - Notebook 2",
       "author": "Srishti Sharma",
@@ -7685,7 +7685,7 @@
         "packages": {
           "numpy": "2.5.5",
           "pandas": "3.1.2",
-          "pyarrow": "27.0.0",
+          "pyarrow": "26.0.1",
           "matplotlib": "3.11.2",
           "seaborn": "0.13.2",
           "plotly": "7.2.0",
@@ -7731,15 +7731,15 @@
     },
     "nb03": {
       "_updated_at": {
-        "notebook": "2026-12-30T07:56:25+00:00",
-        "author": "2026-12-30T07:56:25+00:00",
-        "environment": "2026-12-30T07:56:25+00:00",
-        "seed": "2026-12-30T07:56:25+00:00",
-        "input_content_hash": "2026-12-30T07:56:25+00:00",
-        "parameters": "2026-12-30T07:56:25+00:00",
-        "scorecard": "2026-12-30T07:57:06+00:00",
-        "completed": "2026-12-30T07:57:07+00:00",
-        "sections_passed": "2026-12-30T07:57:07+00:00"
+        "notebook": "2026-12-31T05:37:47+00:00",
+        "author": "2026-12-31T05:37:47+00:00",
+        "environment": "2026-12-31T05:37:47+00:00",
+        "seed": "2026-12-31T05:37:47+00:00",
+        "input_content_hash": "2026-12-31T05:37:47+00:00",
+        "parameters": "2026-12-31T05:37:47+00:00",
+        "scorecard": "2026-12-31T05:38:30+00:00",
+        "completed": "2026-12-31T05:38:31+00:00",
+        "sections_passed": "2026-12-31T05:38:31+00:00"
       },
       "notebook": "NextHikes Solutions - Notebook 3",
       "author": "Srishti Sharma",

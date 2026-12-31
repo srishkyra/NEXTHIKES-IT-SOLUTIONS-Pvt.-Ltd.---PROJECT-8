@@ -1,13 +1,13 @@
 level,name,week,scenario,basis,postings,week_start
 total,All postings,1,Conservative,forecast,40945.863212948316,2024-03-24
-category,"Video, Audio & Animation",1,Conservative,forecast,4798.238268892639,2024-03-24
-category,Writing & Translation,1,Conservative,forecast,2079.8943417769233,2024-03-24
-category,"Data, AI & Analytics",1,Conservative,forecast,1870.6178977505972,2024-03-24
-category,Design & Creative,1,Conservative,forecast,5800.191809988789,2024-03-24
+category,"Video, Audio & Animation",1,Conservative,forecast,4798.238268892638,2024-03-24
+category,Writing & Translation,1,Conservative,forecast,2079.8943417769246,2024-03-24
+category,"Data, AI & Analytics",1,Conservative,forecast,1870.6178977505974,2024-03-24
+category,Design & Creative,1,Conservative,forecast,5800.19180998879,2024-03-24
 category,Web Development,1,Conservative,forecast,6315.199628075687,2024-03-24
-category,Software & Mobile Development,1,Conservative,forecast,4510.300792501638,2024-03-24
+category,Software & Mobile Development,1,Conservative,forecast,4510.300792501639,2024-03-24
 category,Admin & Customer Support,1,Conservative,forecast,2561.996899233347,2024-03-24
-category,Sales & Lead Generation,1,Conservative,forecast,1767.8199178392028,2024-03-24
+category,Sales & Lead Generation,1,Conservative,forecast,1767.8199178392026,2024-03-24
 category,Digital Marketing,1,Conservative,forecast,3910.891598845632,2024-03-24
 category,"Finance, Accounting & Legal",1,Conservative,forecast,1070.4377044499793,2024-03-24
 theme,AI and machine learning,1,Conservative,scenario,931.05944263591,2024-03-24
@@ -32,29 +32,29 @@ theme,Blockchain and crypto,1,Base,scenario,575.1222500329337,2024-03-24
 theme,Cloud and DevOps,1,Base,scenario,474.0561190883942,2024-03-24
 theme,Data analytics,1,Base,scenario,390.76709260966936,2024-03-24
 total,All postings,1,Optimistic,forecast,42653.805003350455,2024-03-24
-category,"Video, Audio & Animation",1,Optimistic,forecast,5243.912131723864,2024-03-24
+category,"Video, Audio & Animation",1,Optimistic,forecast,5243.912131723865,2024-03-24
 category,Writing & Translation,1,Optimistic,forecast,2751.553714325406,2024-03-24
 category,"Data, AI & Analytics",1,Optimistic,forecast,2204.881496037306,2024-03-24
-category,Design & Creative,1,Optimistic,forecast,6624.462092872969,2024-03-24
-category,Web Development,1,Optimistic,forecast,7027.385730367747,2024-03-24
+category,Design & Creative,1,Optimistic,forecast,6624.462092872972,2024-03-24
+category,Web Development,1,Optimistic,forecast,7027.385730367745,2024-03-24
 category,Software & Mobile Development,1,Optimistic,forecast,4991.864148431456,2024-03-24
-category,Admin & Customer Support,1,Optimistic,forecast,3285.6460732266437,2024-03-24
+category,Admin & Customer Support,1,Optimistic,forecast,3285.646073226645,2024-03-24
 category,Sales & Lead Generation,1,Optimistic,forecast,2083.4717236080573,2024-03-24
-category,Digital Marketing,1,Optimistic,forecast,4349.327978742743,2024-03-24
-category,"Finance, Accounting & Legal",1,Optimistic,forecast,1349.9159807373512,2024-03-24
+category,Digital Marketing,1,Optimistic,forecast,4349.327978742742,2024-03-24
+category,"Finance, Accounting & Legal",1,Optimistic,forecast,1349.9159807373521,2024-03-24
 theme,AI and machine learning,1,Optimistic,scenario,1010.7776745841526,2024-03-24
 theme,Automation and no-code,1,Optimistic,scenario,456.8364560020623,2024-03-24
 theme,Blockchain and crypto,1,Optimistic,scenario,638.764025394972,2024-03-24
 theme,Cloud and DevOps,1,Optimistic,scenario,498.8048894112713,2024-03-24
 theme,Data analytics,1,Optimistic,scenario,409.05010171605727,2024-03-24
 total,All postings,2,Conservative,forecast,40103.099498327756,2024-03-31
-category,"Video, Audio & Animation",2,Conservative,forecast,4591.904967659292,2024-03-31
-category,Writing & Translation,2,Conservative,forecast,1849.6813547426882,2024-03-31
-category,"Data, AI & Analytics",2,Conservative,forecast,1844.6916523955874,2024-03-31
-category,Design & Creative,2,Conservative,forecast,5828.765851948629,2024-03-31
+category,"Video, Audio & Animation",2,Conservative,forecast,4591.904967659291,2024-03-31
+category,Writing & Translation,2,Conservative,forecast,1849.6813547426884,2024-03-31
+category,"Data, AI & Analytics",2,Conservative,forecast,1844.6916523955872,2024-03-31
+category,Design & Creative,2,Conservative,forecast,5828.765851948627,2024-03-31
 category,Web Development,2,Conservative,forecast,6369.98638234723,2024-03-31
-category,Software & Mobile Development,2,Conservative,forecast,4408.844342642595,2024-03-31
-category,Admin & Customer Support,2,Conservative,forecast,2552.576609994287,2024-03-31
+category,Software & Mobile Development,2,Conservative,forecast,4408.844342642596,2024-03-31
+category,Admin & Customer Support,2,Conservative,forecast,2552.5766099942884,2024-03-31
 category,Sales & Lead Generation,2,Conservative,forecast,1722.165068858171,2024-03-31
 category,Digital Marketing,2,Conservative,forecast,3507.947080093167,2024-03-31
 category,"Finance, Accounting & Legal",2,Conservative,forecast,981.0438199222368,2024-03-31
@@ -65,12 +65,12 @@ theme,Cloud and DevOps,2,Conservative,scenario,441.35282582973014,2024-03-31
 theme,Data analytics,2,Conservative,scenario,344.9729181342989,2024-03-31
 total,All postings,2,Base,forecast,42483.0,2024-03-31
 category,"Video, Audio & Animation",2,Base,forecast,5137.224599120395,2024-03-31
-category,Writing & Translation,2,Base,forecast,2615.7798735594242,2024-03-31
-category,"Data, AI & Analytics",2,Base,forecast,2048.2293345298203,2024-03-31
+category,Writing & Translation,2,Base,forecast,2615.779873559425,2024-03-31
+category,"Data, AI & Analytics",2,Base,forecast,2048.229334529821,2024-03-31
 category,Design & Creative,2,Base,forecast,6281.624465179241,2024-03-31
-category,Web Development,2,Base,forecast,6749.965382978067,2024-03-31
+category,Web Development,2,Base,forecast,6749.965382978068,2024-03-31
 category,Software & Mobile Development,2,Base,forecast,4746.52248397248,2024-03-31
-category,Admin & Customer Support,2,Base,forecast,3214.529554179231,2024-03-31
+category,Admin & Customer Support,2,Base,forecast,3214.5295541792316,2024-03-31
 category,Sales & Lead Generation,2,Base,forecast,1913.2382210527496,2024-03-31
 category,Digital Marketing,2,Base,forecast,4109.76842261761,2024-03-31
 category,"Finance, Accounting & Legal",2,Base,forecast,1233.8901274937864,2024-03-31
@@ -80,29 +80,29 @@ theme,Blockchain and crypto,2,Base,scenario,575.1222500329337,2024-03-31
 theme,Cloud and DevOps,2,Base,scenario,474.0561190883942,2024-03-31
 theme,Data analytics,2,Base,scenario,390.76709260966936,2024-03-31
 total,All postings,2,Optimistic,forecast,42483.0,2024-03-31
-category,"Video, Audio & Animation",2,Optimistic,forecast,5351.314265467386,2024-03-31
-category,Writing & Translation,2,Optimistic,forecast,2615.7798735594242,2024-03-31
-category,"Data, AI & Analytics",2,Optimistic,forecast,2197.5299834049233,2024-03-31
+category,"Video, Audio & Animation",2,Optimistic,forecast,5351.314265467387,2024-03-31
+category,Writing & Translation,2,Optimistic,forecast,2615.779873559425,2024-03-31
+category,"Data, AI & Analytics",2,Optimistic,forecast,2197.5299834049238,2024-03-31
 category,Design & Creative,2,Optimistic,forecast,6456.13078443899,2024-03-31
-category,Web Development,2,Optimistic,forecast,6903.795773862825,2024-03-31
-category,Software & Mobile Development,2,Optimistic,forecast,4948.173261491282,2024-03-31
-category,Admin & Customer Support,2,Optimistic,forecast,3214.529554179231,2024-03-31
+category,Web Development,2,Optimistic,forecast,6903.795773862824,2024-03-31
+category,Software & Mobile Development,2,Optimistic,forecast,4948.173261491283,2024-03-31
+category,Admin & Customer Support,2,Optimistic,forecast,3214.5295541792316,2024-03-31
 category,Sales & Lead Generation,2,Optimistic,forecast,2048.403667895043,2024-03-31
 category,Digital Marketing,2,Optimistic,forecast,4352.470924869909,2024-03-31
-category,"Finance, Accounting & Legal",2,Optimistic,forecast,1302.1324048045985,2024-03-31
+category,"Finance, Accounting & Legal",2,Optimistic,forecast,1302.1324048045992,2024-03-31
 theme,AI and machine learning,2,Optimistic,scenario,1015.9632042204902,2024-03-31
 theme,Automation and no-code,2,Optimistic,scenario,463.4706502472682,2024-03-31
 theme,Blockchain and crypto,2,Optimistic,scenario,685.0732289053376,2024-03-31
 theme,Cloud and DevOps,2,Optimistic,scenario,515.0085155879435,2024-03-31
 theme,Data analytics,2,Optimistic,scenario,420.72807222795285,2024-03-31
 total,All postings,3,Conservative,scenario,39511.74397264828,2024-04-07
-category,"Video, Audio & Animation",3,Conservative,scenario,4451.071734191635,2024-04-07
-category,Writing & Translation,3,Conservative,scenario,1706.1041862924553,2024-04-07
-category,"Data, AI & Analytics",3,Conservative,scenario,1806.8417568306895,2024-04-07
-category,Design & Creative,3,Conservative,scenario,5673.264812966549,2024-04-07
+category,"Video, Audio & Animation",3,Conservative,scenario,4451.071734191634,2024-04-07
+category,Writing & Translation,3,Conservative,scenario,1706.1041862924556,2024-04-07
+category,"Data, AI & Analytics",3,Conservative,scenario,1806.8417568306893,2024-04-07
+category,Design & Creative,3,Conservative,scenario,5673.264812966547,2024-04-07
 category,Web Development,3,Conservative,scenario,6174.966067431094,2024-04-07
-category,Software & Mobile Development,3,Conservative,scenario,4343.832049415954,2024-04-07
-category,Admin & Customer Support,3,Conservative,scenario,2402.8791573734925,2024-04-07
+category,Software & Mobile Development,3,Conservative,scenario,4343.832049415955,2024-04-07
+category,Admin & Customer Support,3,Conservative,scenario,2402.8791573734934,2024-04-07
 category,Sales & Lead Generation,3,Conservative,scenario,1696.7702280019444,2024-04-07
 category,Digital Marketing,3,Conservative,scenario,3423.530609164592,2024-04-07
 category,"Finance, Accounting & Legal",3,Conservative,scenario,921.3890678414206,2024-04-07
@@ -113,12 +113,12 @@ theme,Cloud and DevOps,3,Conservative,scenario,432.69144515594894,2024-04-07
 theme,Data analytics,3,Conservative,scenario,331.51233544984433,2024-04-07
 total,All postings,3,Base,scenario,42093.68200295031,2024-04-07
 category,"Video, Audio & Animation",3,Base,scenario,5090.1466151897885,2024-04-07
-category,Writing & Translation,3,Base,scenario,2525.727887068834,2024-04-07
-category,"Data, AI & Analytics",3,Base,scenario,2029.459178419904,2024-04-07
+category,Writing & Translation,3,Base,scenario,2525.727887068835,2024-04-07
+category,"Data, AI & Analytics",3,Base,scenario,2029.4591784199044,2024-04-07
 category,Design & Creative,3,Base,scenario,6224.059098915043,2024-04-07
-category,Web Development,3,Base,scenario,6688.108098816031,2024-04-07
+category,Web Development,3,Base,scenario,6688.108098816032,2024-04-07
 category,Software & Mobile Development,3,Base,scenario,4776.205892539988,2024-04-07
-category,Admin & Customer Support,3,Base,scenario,3185.0713189441935,2024-04-07
+category,Admin & Customer Support,3,Base,scenario,3185.071318944194,2024-04-07
 category,Sales & Lead Generation,3,Base,scenario,1944.6496914749882,2024-04-07
 category,Digital Marketing,3,Base,scenario,4072.106138630331,2024-04-07
 category,"Finance, Accounting & Legal",3,Base,scenario,1222.5826484312138,2024-04-07
@@ -128,29 +128,29 @@ theme,Blockchain and crypto,3,Base,scenario,569.8517784927521,2024-04-07
 theme,Cloud and DevOps,3,Base,scenario,469.71182657673904,2024-04-07
 theme,Data analytics,3,Base,scenario,387.18606815735365,2024-04-07
 total,All postings,3,Optimistic,scenario,42695.94351504184,2024-04-07
-category,"Video, Audio & Animation",3,Optimistic,scenario,5452.20905094251,2024-04-07
-category,Writing & Translation,3,Optimistic,scenario,2628.8913148618617,2024-04-07
-category,"Data, AI & Analytics",3,Optimistic,scenario,2242.8053899767388,2024-04-07
+category,"Video, Audio & Animation",3,Optimistic,scenario,5452.209050942511,2024-04-07
+category,Writing & Translation,3,Optimistic,scenario,2628.8913148618626,2024-04-07
+category,"Data, AI & Analytics",3,Optimistic,scenario,2242.805389976739,2024-04-07
 category,Design & Creative,3,Optimistic,scenario,6504.715424857682,2024-04-07
-category,Web Development,3,Optimistic,scenario,7057.167299217856,2024-04-07
-category,Software & Mobile Development,3,Optimistic,scenario,5084.786532825319,2024-04-07
-category,Admin & Customer Support,3,Optimistic,scenario,3251.261655500915,2024-04-07
+category,Web Development,3,Optimistic,scenario,7057.1672992178555,2024-04-07
+category,Software & Mobile Development,3,Optimistic,scenario,5084.78653282532,2024-04-07
+category,Admin & Customer Support,3,Optimistic,scenario,3251.2616555009154,2024-04-07
 category,Sales & Lead Generation,3,Optimistic,scenario,2128.5804137853575,2024-04-07
 category,Digital Marketing,3,Optimistic,scenario,4432.98641031427,2024-04-07
-category,"Finance, Accounting & Legal",3,Optimistic,scenario,1313.6271298450913,2024-04-07
+category,"Finance, Accounting & Legal",3,Optimistic,scenario,1313.627129845092,2024-04-07
 theme,AI and machine learning,3,Optimistic,scenario,1028.47919404317,2024-04-07
 theme,Automation and no-code,3,Optimistic,scenario,472.5985660568496,2024-04-07
 theme,Blockchain and crypto,3,Optimistic,scenario,727.7967539220595,2024-04-07
 theme,Cloud and DevOps,3,Optimistic,scenario,532.2238026885959,2024-04-07
 theme,Data analytics,3,Optimistic,scenario,433.5431359532943,2024-04-07
 total,All postings,4,Conservative,scenario,39045.63559858741,2024-04-14
-category,"Video, Audio & Animation",4,Conservative,scenario,4340.756590142579,2024-04-14
-category,Writing & Translation,4,Conservative,scenario,1594.033773142928,2024-04-14
-category,"Data, AI & Analytics",4,Conservative,scenario,1777.1088362255616,2024-04-14
-category,Design & Creative,4,Conservative,scenario,5551.354757359103,2024-04-14
+category,"Video, Audio & Animation",4,Conservative,scenario,4340.756590142578,2024-04-14
+category,Writing & Translation,4,Conservative,scenario,1594.0337731429283,2024-04-14
+category,"Data, AI & Analytics",4,Conservative,scenario,1777.1088362255614,2024-04-14
+category,Design & Creative,4,Conservative,scenario,5551.354757359101,2024-04-14
 category,Web Development,4,Conservative,scenario,6022.204428622162,2024-04-14
-category,Software & Mobile Development,4,Conservative,scenario,4292.589145656801,2024-04-14
-category,Admin & Customer Support,4,Conservative,scenario,2285.9446589413806,2024-04-14
+category,Software & Mobile Development,4,Conservative,scenario,4292.5891456568015,2024-04-14
+category,Admin & Customer Support,4,Conservative,scenario,2285.944658941382,2024-04-14
 category,Sales & Lead Generation,4,Conservative,scenario,1676.753930754312,2024-04-14
 category,Digital Marketing,4,Conservative,scenario,3357.3017637617804,2024-04-14
 category,"Finance, Accounting & Legal",4,Conservative,scenario,874.7954550053862,2024-04-14
@@ -161,12 +161,12 @@ theme,Cloud and DevOps,4,Conservative,scenario,425.88483731821975,2024-04-14
 theme,Data analytics,4,Conservative,scenario,320.9816850311539,2024-04-14
 total,All postings,4,Base,scenario,41785.08180115975,2024-04-14
 category,"Video, Audio & Animation",4,Base,scenario,5052.829369516649,2024-04-14
-category,Writing & Translation,4,Base,scenario,2454.7340581223343,2024-04-14
-category,"Data, AI & Analytics",4,Base,scenario,2014.580662638315,2024-04-14
+category,Writing & Translation,4,Base,scenario,2454.7340581223352,2024-04-14
+category,"Data, AI & Analytics",4,Base,scenario,2014.5806626383155,2024-04-14
 category,Design & Creative,4,Base,scenario,6178.4288332198985,2024-04-14
-category,Web Development,4,Base,scenario,6639.075764017021,2024-04-14
+category,Web Development,4,Base,scenario,6639.075764017022,2024-04-14
 category,Software & Mobile Development,4,Base,scenario,4799.3057946767885,2024-04-14
-category,Admin & Customer Support,4,Base,scenario,3161.7206970699986,2024-04-14
+category,Admin & Customer Support,4,Base,scenario,3161.720697069999,2024-04-14
 category,Sales & Lead Generation,4,Base,scenario,1969.2615211482298,2024-04-14
 category,Digital Marketing,4,Base,scenario,4042.2524238613114,2024-04-14
 category,"Finance, Accounting & Legal",4,Base,scenario,1213.619563377617,2024-04-14
@@ -176,16 +176,16 @@ theme,Blockchain and crypto,4,Base,scenario,565.6740405172231,2024-04-14
 theme,Cloud and DevOps,4,Base,scenario,466.2682417543224,2024-04-14
 theme,Data analytics,4,Base,scenario,384.3475020572088,2024-04-14
 total,All postings,4,Optimistic,scenario,42867.1522204557,2024-04-14
-category,"Video, Audio & Animation",4,Optimistic,scenario,5533.567081627637,2024-04-14
-category,Writing & Translation,4,Optimistic,scenario,2639.4330441606335,2024-04-14
-category,"Data, AI & Analytics",4,Optimistic,scenario,2279.3171735830015,2024-04-14
+category,"Video, Audio & Animation",4,Optimistic,scenario,5533.567081627638,2024-04-14
+category,Writing & Translation,4,Optimistic,scenario,2639.4330441606344,2024-04-14
+category,"Data, AI & Analytics",4,Optimistic,scenario,2279.317173583002,2024-04-14
 category,Design & Creative,4,Optimistic,scenario,6543.830004203991,2024-04-14
-category,Web Development,4,Optimistic,scenario,7180.860530962067,2024-04-14
-category,Software & Mobile Development,4,Optimistic,scenario,5194.983647568621,2024-04-14
-category,Admin & Customer Support,4,Optimistic,scenario,3280.860776992868,2024-04-14
+category,Web Development,4,Optimistic,scenario,7180.860530962066,2024-04-14
+category,Software & Mobile Development,4,Optimistic,scenario,5194.983647568622,2024-04-14
+category,Admin & Customer Support,4,Optimistic,scenario,3280.8607769928685,2024-04-14
 category,Sales & Lead Generation,4,Optimistic,scenario,2193.267581638776,2024-04-14
 category,Digital Marketing,4,Optimistic,scenario,4497.909966049904,2024-04-14
-category,"Finance, Accounting & Legal",4,Optimistic,scenario,1322.8849398967848,2024-04-14
+category,"Finance, Accounting & Legal",4,Optimistic,scenario,1322.8849398967855,2024-04-14
 theme,AI and machine learning,4,Optimistic,scenario,1038.565988842838,2024-04-14
 theme,Automation and no-code,4,Optimistic,scenario,479.9593307425393,2024-04-14
 theme,Blockchain and crypto,4,Optimistic,scenario,762.2729329010549,2024-04-14
@@ -193,12 +193,12 @@ theme,Cloud and DevOps,4,Optimistic,scenario,546.1120096472479,2024-04-14
 theme,Data analytics,4,Optimistic,scenario,443.88091977863917,2024-04-14
 total,All postings,5,Conservative,scenario,38677.14773359964,2024-04-21
 category,"Video, Audio & Animation",5,Conservative,scenario,4253.981996838622,2024-04-21
-category,Writing & Translation,5,Conservative,scenario,1506.1292590960745,2024-04-21
-category,"Data, AI & Analytics",5,Conservative,scenario,1753.6666561824516,2024-04-21
-category,Design & Creative,5,Conservative,scenario,5455.392347322782,2024-04-21
+category,Writing & Translation,5,Conservative,scenario,1506.129259096075,2024-04-21
+category,"Data, AI & Analytics",5,Conservative,scenario,1753.6666561824513,2024-04-21
+category,Design & Creative,5,Conservative,scenario,5455.392347322781,2024-04-21
 category,Web Development,5,Conservative,scenario,5902.040152289227,2024-04-21
-category,Software & Mobile Development,5,Conservative,scenario,4252.078420570538,2024-04-21
-category,Admin & Customer Support,5,Conservative,scenario,2194.1694466736503,2024-04-21
+category,Software & Mobile Development,5,Conservative,scenario,4252.078420570539,2024-04-21
+category,Admin & Customer Support,5,Conservative,scenario,2194.1694466736517,2024-04-21
 category,Sales & Lead Generation,5,Conservative,scenario,1660.9297940337444,2024-04-21
 category,Digital Marketing,5,Conservative,scenario,3305.1388209430293,2024-04-21
 category,"Finance, Accounting & Legal",5,Conservative,scenario,838.2299998623201,2024-04-21
@@ -209,12 +209,12 @@ theme,Cloud and DevOps,5,Conservative,scenario,420.5166394699715,2024-04-21
 theme,Data analytics,5,Conservative,scenario,312.70652577742413,2024-04-21
 total,All postings,5,Base,scenario,41540.01158516356,2024-04-21
 category,"Video, Audio & Animation",5,Base,scenario,5023.194439259196,2024-04-21
-category,Writing & Translation,5,Base,scenario,2398.601597932011,2024-04-21
-category,"Data, AI & Analytics",5,Base,scenario,2002.7651127613533,2024-04-21
+category,Writing & Translation,5,Base,scenario,2398.601597932012,2024-04-21
+category,"Data, AI & Analytics",5,Base,scenario,2002.7651127613537,2024-04-21
 category,Design & Creative,5,Base,scenario,6142.192242948768,2024-04-21
-category,Web Development,5,Base,scenario,6600.137471656,2024-04-21
+category,Web Development,5,Base,scenario,6600.137471656001,2024-04-21
 category,Software & Mobile Development,5,Base,scenario,4817.377556053083,2024-04-21
-category,Admin & Customer Support,5,Base,scenario,3143.1771513653907,2024-04-21
+category,Admin & Customer Support,5,Base,scenario,3143.177151365391,2024-04-21
 category,Sales & Lead Generation,5,Base,scenario,1988.624264161001,2024-04-21
 category,Digital Marketing,5,Base,scenario,4018.5445445913624,2024-04-21
 category,"Finance, Accounting & Legal",5,Base,scenario,1206.5016639811413,2024-04-21
@@ -224,29 +224,29 @@ theme,Blockchain and crypto,5,Base,scenario,562.3563526411365,2024-04-21
 theme,Cloud and DevOps,5,Base,scenario,463.53357057998653,2024-04-21
 theme,Data analytics,5,Base,scenario,382.0932974155861,2024-04-21
 total,All postings,5,Optimistic,scenario,43004.66841580774,2024-04-21
-category,"Video, Audio & Animation",5,Optimistic,scenario,5599.067185629745,2024-04-21
-category,Writing & Translation,5,Optimistic,scenario,2647.900245066651,2024-04-21
-category,"Data, AI & Analytics",5,Optimistic,scenario,2308.71435085828,2024-04-21
+category,"Video, Audio & Animation",5,Optimistic,scenario,5599.067185629746,2024-04-21
+category,Writing & Translation,5,Optimistic,scenario,2647.900245066652,2024-04-21
+category,"Data, AI & Analytics",5,Optimistic,scenario,2308.7143508582803,2024-04-21
 category,Design & Creative,5,Optimistic,scenario,6575.280588074776,2024-04-21
-category,Web Development,5,Optimistic,scenario,7280.456736642936,2024-04-21
-category,Software & Mobile Development,5,Optimistic,scenario,5283.725326404188,2024-04-21
-category,Admin & Customer Support,5,Optimistic,scenario,3304.677530529628,2024-04-21
+category,Web Development,5,Optimistic,scenario,7280.4567366429355,2024-04-21
+category,Software & Mobile Development,5,Optimistic,scenario,5283.72532640419,2024-04-21
+category,Admin & Customer Support,5,Optimistic,scenario,3304.6775305296283,2024-04-21
 category,Sales & Lead Generation,5,Optimistic,scenario,2245.3689358148936,2024-04-21
 category,Digital Marketing,5,Optimistic,scenario,4550.178080825175,2024-04-21
-category,"Finance, Accounting & Legal",5,Optimistic,scenario,1330.331127039944,2024-04-21
+category,"Finance, Accounting & Legal",5,Optimistic,scenario,1330.3311270399447,2024-04-21
 theme,AI and machine learning,5,Optimistic,scenario,1046.6830850803667,2024-04-21
 theme,Automation and no-code,5,Optimistic,scenario,485.88558246582454,2024-04-21
 theme,Blockchain and crypto,5,Optimistic,scenario,790.0454632028597,2024-04-21
 theme,Cloud and DevOps,5,Optimistic,scenario,557.2972932005674,2024-04-21
 theme,Data analytics,5,Optimistic,scenario,452.2063790295577,2024-04-21
 total,All postings,6,Conservative,scenario,38385.13948481731,2024-04-28
-category,"Video, Audio & Animation",6,Conservative,scenario,4185.4941450582855,2024-04-28
-category,Writing & Translation,6,Conservative,scenario,1436.9093916683053,2024-04-28
-category,"Data, AI & Analytics",6,Conservative,scenario,1735.1301900535627,2024-04-28
-category,Design & Creative,6,Conservative,scenario,5379.610097653815,2024-04-28
+category,"Video, Audio & Animation",6,Conservative,scenario,4185.494145058285,2024-04-28
+category,Writing & Translation,6,Conservative,scenario,1436.9093916683055,2024-04-28
+category,"Data, AI & Analytics",6,Conservative,scenario,1735.1301900535625,2024-04-28
+category,Design & Creative,6,Conservative,scenario,5379.610097653813,2024-04-28
 category,Web Development,6,Conservative,scenario,5807.198469363362,2024-04-28
-category,Software & Mobile Development,6,Conservative,scenario,4219.9756920594255,2024-04-28
-category,Admin & Customer Support,6,Conservative,scenario,2121.8661831871823,2024-04-28
+category,Software & Mobile Development,6,Conservative,scenario,4219.975692059426,2024-04-28
+category,Admin & Customer Support,6,Conservative,scenario,2121.8661831871837,2024-04-28
 category,Sales & Lead Generation,6,Conservative,scenario,1648.3899551643735,2024-04-28
 category,Digital Marketing,6,Conservative,scenario,3263.9259817776297,2024-04-28
 category,"Finance, Accounting & Legal",6,Conservative,scenario,809.4246890199264,2024-04-28
@@ -257,12 +257,12 @@ theme,Cloud and DevOps,6,Conservative,scenario,416.27075814734303,2024-04-28
 theme,Data analytics,6,Conservative,scenario,306.1805599347041,2024-04-28
 total,All postings,6,Base,scenario,41345.105285157166,2024-04-28
 category,"Video, Audio & Animation",6,Base,scenario,4999.625542549539,2024-04-28
-category,Writing & Translation,6,Base,scenario,2354.1156625112562,2024-04-28
-category,"Data, AI & Analytics",6,Base,scenario,1993.3681115806985,2024-04-28
+category,Writing & Translation,6,Base,scenario,2354.115662511257,2024-04-28
+category,"Data, AI & Analytics",6,Base,scenario,1993.368111580699,2024-04-28
 category,Design & Creative,6,Base,scenario,6113.372993306847,2024-04-28
-category,Web Development,6,Base,scenario,6569.169536765163,2024-04-28
+category,Web Development,6,Base,scenario,6569.169536765164,2024-04-28
 category,Software & Mobile Development,6,Base,scenario,4831.576681165661,2024-04-28
-category,Admin & Customer Support,6,Base,scenario,3128.4293213706574,2024-04-28
+category,Admin & Customer Support,6,Base,scenario,3128.429321370658,2024-04-28
 category,Sales & Lead Generation,6,Base,scenario,2003.907574838034,2024-04-28
 category,Digital Marketing,6,Base,scenario,3999.6894788677673,2024-04-28
 category,"Finance, Accounting & Legal",6,Base,scenario,1200.8407417448532,2024-04-28
@@ -272,29 +272,29 @@ theme,Blockchain and crypto,6,Base,scenario,559.7177689769585,2024-04-28
 theme,Cloud and DevOps,6,Base,scenario,461.35866475490576,2024-04-28
 theme,Data analytics,6,Base,scenario,380.3005104611619,2024-04-28
 total,All postings,6,Optimistic,scenario,43115.03428947258,2024-04-28
-category,"Video, Audio & Animation",6,Optimistic,scenario,5651.733398815303,2024-04-28
-category,Writing & Translation,6,Optimistic,scenario,2654.6957357584643,2024-04-28
-category,"Data, AI & Analytics",6,Optimistic,scenario,2332.352879758842,2024-04-28
+category,"Video, Audio & Animation",6,Optimistic,scenario,5651.733398815304,2024-04-28
+category,Writing & Translation,6,Optimistic,scenario,2654.695735758465,2024-04-28
+category,"Data, AI & Analytics",6,Optimistic,scenario,2332.3528797588424,2024-04-28
 category,Design & Creative,6,Optimistic,scenario,6600.543240732124,2024-04-28
-category,Web Development,6,Optimistic,scenario,7360.546487438077,2024-04-28
-category,Software & Mobile Development,6,Optimistic,scenario,5355.094393100628,2024-04-28
-category,Admin & Customer Support,6,Optimistic,scenario,3323.819345446187,2024-04-28
+category,Web Development,6,Optimistic,scenario,7360.546487438075,2024-04-28
+category,Software & Mobile Development,6,Optimistic,scenario,5355.094393100629,2024-04-28
+category,Admin & Customer Support,6,Optimistic,scenario,3323.8193454461875,2024-04-28
 category,Sales & Lead Generation,6,Optimistic,scenario,2287.276254137393,2024-04-28
 category,Digital Marketing,6,Optimistic,scenario,4592.2043990141565,2024-04-28
-category,"Finance, Accounting & Legal",6,Optimistic,scenario,1336.3137613026422,2024-04-28
+category,"Finance, Accounting & Legal",6,Optimistic,scenario,1336.313761302643,2024-04-28
 theme,AI and machine learning,6,Optimistic,scenario,1053.2074184563496,2024-04-28
 theme,Automation and no-code,6,Optimistic,scenario,490.6507988249806,2024-04-28
 theme,Blockchain and crypto,6,Optimistic,scenario,812.3867611614206,2024-04-28
 theme,Cloud and DevOps,6,Optimistic,scenario,566.2935932404182,2024-04-28
 theme,Data analytics,6,Optimistic,scenario,458.90228208823197,2024-04-28
 total,All postings,7,Conservative,scenario,38153.29659014616,2024-05-05
-category,"Video, Audio & Animation",7,Conservative,scenario,4131.293265218927,2024-05-05
-category,Writing & Translation,7,Conservative,scenario,1382.2311008395895,2024-05-05
-category,"Data, AI & Analytics",7,Conservative,scenario,1720.4385679822929,2024-05-05
-category,Design & Creative,7,Conservative,scenario,5319.609174946177,2024-05-05
+category,"Video, Audio & Animation",7,Conservative,scenario,4131.2932652189265,2024-05-05
+category,Writing & Translation,7,Conservative,scenario,1382.2311008395898,2024-05-05
+category,"Data, AI & Analytics",7,Conservative,scenario,1720.4385679822926,2024-05-05
+category,Design & Creative,7,Conservative,scenario,5319.609174946175,2024-05-05
 category,Web Development,7,Conservative,scenario,5732.140917260453,2024-05-05
-category,Software & Mobile Development,7,Conservative,scenario,4194.487406930855,2024-05-05
-category,Admin & Customer Support,7,Conservative,scenario,2064.7295976273867,2024-05-05
+category,Software & Mobile Development,7,Conservative,scenario,4194.487406930856,2024-05-05
+category,Admin & Customer Support,7,Conservative,scenario,2064.7295976273876,2024-05-05
 category,Sales & Lead Generation,7,Conservative,scenario,1638.433823601967,2024-05-05
 category,Digital Marketing,7,Conservative,scenario,3231.2831966925028,2024-05-05
 category,"Finance, Accounting & Legal",7,Conservative,scenario,786.6630280749223,2024-05-05
@@ -305,12 +305,12 @@ theme,Cloud and DevOps,7,Conservative,scenario,412.9048729676286,2024-05-05
 theme,Data analytics,7,Conservative,scenario,301.01932883172753,2024-05-05
 total,All postings,7,Base,scenario,41189.91184756298,2024-05-05
 category,"Video, Audio & Animation",7,Base,scenario,4980.8588936492515,2024-05-05
-category,Writing & Translation,7,Base,scenario,2318.793688055445,2024-05-05
-category,"Data, AI & Analytics",7,Base,scenario,1985.8857833221732,2024-05-05
+category,Writing & Translation,7,Base,scenario,2318.7936880554457,2024-05-05
+category,"Data, AI & Analytics",7,Base,scenario,1985.8857833221737,2024-05-05
 category,Design & Creative,7,Base,scenario,6090.425769842711,2024-05-05
-category,Web Development,7,Base,scenario,6544.511430430249,2024-05-05
+category,Web Development,7,Base,scenario,6544.51143043025,2024-05-05
 category,Software & Mobile Development,7,Base,scenario,4842.772169974985,2024-05-05
-category,Admin & Customer Support,7,Base,scenario,3116.686414990195,2024-05-05
+category,Admin & Customer Support,7,Base,scenario,3116.6864149901953,2024-05-05
 category,Sales & Lead Generation,7,Base,scenario,2016.0029427870825,2024-05-05
 category,Digital Marketing,7,Base,scenario,3984.67620086899,2024-05-05
 category,"Finance, Accounting & Legal",7,Base,scenario,1196.3332528551964,2024-05-05
@@ -320,29 +320,29 @@ theme,Blockchain and crypto,7,Base,scenario,557.6168062620017,2024-05-05
 theme,Cloud and DevOps,7,Base,scenario,459.6269038450386,2024-05-05
 theme,Data analytics,7,Base,scenario,378.87301032226446,2024-05-05
 total,All postings,7,Optimistic,scenario,43203.553580102875,2024-05-05
-category,"Video, Audio & Animation",7,Optimistic,scenario,5694.037399959842,2024-05-05
-category,Writing & Translation,7,Optimistic,scenario,2660.146080104496,2024-05-05
-category,"Data, AI & Analytics",7,Optimistic,scenario,2351.341329073052,2024-05-05
+category,"Video, Audio & Animation",7,Optimistic,scenario,5694.037399959844,2024-05-05
+category,Writing & Translation,7,Optimistic,scenario,2660.146080104497,2024-05-05
+category,"Data, AI & Analytics",7,Optimistic,scenario,2351.3413290730523,2024-05-05
 category,Design & Creative,7,Optimistic,scenario,6620.8190066804245,2024-05-05
-category,Web Development,7,Optimistic,scenario,7424.883576937762,2024-05-05
-category,Software & Mobile Development,7,Optimistic,scenario,5412.431124029401,2024-05-05
-category,Admin & Customer Support,7,Optimistic,scenario,3339.1896074560404,2024-05-05
+category,Web Development,7,Optimistic,scenario,7424.883576937761,2024-05-05
+category,Software & Mobile Development,7,Optimistic,scenario,5412.431124029402,2024-05-05
+category,Admin & Customer Support,7,Optimistic,scenario,3339.189607456041,2024-05-05
 category,Sales & Lead Generation,7,Optimistic,scenario,2320.9475156336084,2024-05-05
 category,Digital Marketing,7,Optimistic,scenario,4625.961584940342,2024-05-05
-category,"Finance, Accounting & Legal",7,Optimistic,scenario,1341.1163703555508,2024-05-05
+category,"Finance, Accounting & Legal",7,Optimistic,scenario,1341.1163703555515,2024-05-05
 theme,AI and machine learning,7,Optimistic,scenario,1058.4465843218395,2024-05-05
 theme,Automation and no-code,7,Optimistic,scenario,494.47853400770543,2024-05-05
 theme,Blockchain and crypto,7,Optimistic,scenario,830.3390332073277,2024-05-05
 theme,Cloud and DevOps,7,Optimistic,scenario,573.5215306282477,2024-05-05
 theme,Data analytics,7,Optimistic,scenario,464.28184358735155,2024-05-05
 total,All postings,8,Conservative,scenario,37968.94252309986,2024-05-12
-category,"Video, Audio & Animation",8,Conservative,scenario,4088.3062510801074,2024-05-12
-category,Writing & Translation,8,Conservative,scenario,1338.9304828983265,2024-05-12
-category,"Data, AI & Analytics",8,Conservative,scenario,1708.7725392938803,2024-05-12
-category,Design & Creative,8,Conservative,scenario,5272.004692555576,2024-05-12
+category,"Video, Audio & Animation",8,Conservative,scenario,4088.3062510801064,2024-05-12
+category,Writing & Translation,8,Conservative,scenario,1338.9304828983268,2024-05-12
+category,"Data, AI & Analytics",8,Conservative,scenario,1708.77253929388,2024-05-12
+category,Design & Creative,8,Conservative,scenario,5272.004692555574,2024-05-12
 category,Web Development,8,Conservative,scenario,5672.612102861707,2024-05-12
-category,Software & Mobile Development,8,Conservative,scenario,4174.219936443341,2024-05-12
-category,Admin & Customer Support,8,Conservative,scenario,2019.467732794027,2024-05-12
+category,Software & Mobile Development,8,Conservative,scenario,4174.219936443342,2024-05-12
+category,Admin & Customer Support,8,Conservative,scenario,2019.467732794028,2024-05-12
 category,Sales & Lead Generation,8,Conservative,scenario,1630.5170256850804,2024-05-12
 category,Digital Marketing,8,Conservative,scenario,3205.3766737381616,2024-05-12
 category,"Finance, Accounting & Legal",8,Conservative,scenario,768.6327701993088,2024-05-12
@@ -353,12 +353,12 @@ theme,Cloud and DevOps,8,Conservative,scenario,410.2317206218473,2024-05-12
 theme,Data analytics,8,Conservative,scenario,296.928085058934,2024-05-12
 total,All postings,8,Base,scenario,41066.22312611001,2024-05-12
 category,"Video, Audio & Animation",8,Base,scenario,4965.901928687221,2024-05-12
-category,Writing & Translation,8,Base,scenario,2290.705802953239,2024-05-12
-category,"Data, AI & Analytics",8,Base,scenario,1979.9223893144415,2024-05-12
+category,Writing & Translation,8,Base,scenario,2290.70580295324,2024-05-12
+category,"Data, AI & Analytics",8,Base,scenario,1979.922389314442,2024-05-12
 category,Design & Creative,8,Base,scenario,6072.136899029781,2024-05-12
-category,Web Development,8,Base,scenario,6524.858990911562,2024-05-12
+category,Web Development,8,Base,scenario,6524.858990911563,2024-05-12
 category,Software & Mobile Development,8,Base,scenario,4851.624479197108,2024-05-12
-category,Admin & Customer Support,8,Base,scenario,3107.327352526875,2024-05-12
+category,Admin & Customer Support,8,Base,scenario,3107.3273525268755,2024-05-12
 category,Sales & Lead Generation,8,Base,scenario,2025.5957893500713,2024-05-12
 category,Digital Marketing,8,Base,scenario,3972.710661673044,2024-05-12
 category,"Finance, Accounting & Legal",8,Base,scenario,1192.7407972309902,2024-05-12
@@ -368,16 +368,16 @@ theme,Blockchain and crypto,8,Base,scenario,555.9423450472633,2024-05-12
 theme,Cloud and DevOps,8,Base,scenario,458.246695402438,2024-05-12
 theme,Data analytics,8,Base,scenario,377.7352968352041,2024-05-12
 total,All postings,8,Optimistic,scenario,43274.51440346563,2024-05-12
-category,"Video, Audio & Animation",8,Optimistic,scenario,5727.99042402253,2024-05-12
-category,Writing & Translation,8,Optimistic,scenario,2664.515307644065,2024-05-12
-category,"Data, AI & Analytics",8,Optimistic,scenario,2366.5819350166403,2024-05-12
+category,"Video, Audio & Animation",8,Optimistic,scenario,5727.9904240225305,2024-05-12
+category,Writing & Translation,8,Optimistic,scenario,2664.515307644066,2024-05-12
+category,"Data, AI & Analytics",8,Optimistic,scenario,2366.5819350166407,2024-05-12
 category,Design & Creative,8,Optimistic,scenario,6637.081757406808,2024-05-12
-category,Web Development,8,Optimistic,scenario,7476.5236016650615,2024-05-12
-category,Software & Mobile Development,8,Optimistic,scenario,5458.455575802088,2024-05-12
-category,Admin & Customer Support,8,Optimistic,scenario,3351.5222918301106,2024-05-12
+category,Web Development,8,Optimistic,scenario,7476.523601665061,2024-05-12
+category,Software & Mobile Development,8,Optimistic,scenario,5458.455575802089,2024-05-12
+category,Admin & Customer Support,8,Optimistic,scenario,3351.522291830111,2024-05-12
 category,Sales & Lead Generation,8,Optimistic,scenario,2347.9779020416204,2024-05-12
 category,Digital Marketing,8,Optimistic,scenario,4653.054746852325,2024-05-12
-category,"Finance, Accounting & Legal",8,Optimistic,scenario,1344.9690512961206,2024-05-12
+category,"Finance, Accounting & Legal",8,Optimistic,scenario,1344.9690512961213,2024-05-12
 theme,AI and machine learning,8,Optimistic,scenario,1062.6505651185057,2024-05-12
 theme,Automation and no-code,8,Optimistic,scenario,497.55071504835587,2024-05-12
 theme,Blockchain and crypto,8,Optimistic,scenario,844.7517343789056,2024-05-12
