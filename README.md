@@ -28,7 +28,7 @@ Analysis of Upwork job postings, with demand forecasts, a job recommender and a 
 ### Recommender
 
 - Proxy precision@10 over 20 test queries: 0.945 (shared-words baseline 0.880, random choice 0.089).
-- Manual precision@5: 84% of 25 suggestions. Reviewed with AI assistance (Claude), based on job titles and categories.
+- Manual precision@5: 84% of 25 suggestions. Reviewed manually, based on job titles and categories.
 - The proxy label is the job's title-based category, so treat these figures as indicative.
 
 ### Monthly pipeline
